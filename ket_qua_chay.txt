@@ -1,40 +1,53 @@
-Chạy lúc 23:55 29/11 (giờ VN)
+Chạy lúc 00:20 30/11 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.08%
-Squeeze: đang theo dõi 1 sự kiện
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.25%
+Squeeze: đang theo dõi 0 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: OKX Futures trả về quá ít dữ liệu
 Nến 4h: lấy từ Binance Spot — OK (100 nến)
 Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: chưa đủ dữ liệu
-Chạm cụm: đang theo dõi 9 lần chạm
-Đợt quét: nhịp len, đã quét 1 cụm
+Chạm cụm: đang theo dõi 10 lần chạm
+Đợt quét: nhịp len, đã quét 2 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 34
-CVD 1 giờ: +16 BTC (mua chủ động 50%)
-Funding: +0.0050%
+Kế hoạch chờ: đang theo dõi 40
+CVD 1 giờ: +557 BTC (mua chủ động 58%)
+Funding: +0.0047%
 
-Giá BTC: 59.988 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.08% (nguồn OKX)
-CVD 1 giờ: +16 BTC, mua chủ động 50%
-Funding: +0.0050%
+Giá BTC: 60.094 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.25% (nguồn OKX)
+CVD 1 giờ: +557 BTC, mua chủ động 58%
+Funding: +0.0047%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
 • Vùng gấu nhỏ (bò cũ đổi vai) 60.700–61.300
 Cụm đang canh:
-• long 58.481: đang canh
-• long 58.197: đang canh
-• long 57.960: đang canh
-• long 57.629: đang canh
-• long 57.392: đang canh
-• long 57.250: đang canh
-• long 57.013: đang canh
-• long 56.398: đang canh
-• short 60.233: đang canh
-• short 60.564: đang canh
-• short 60.706: đang canh
-• short 61.133: đang canh
-• short 61.748: đang canh
+• long 59.493: đang canh
+• long 58.496: đang canh
+• long 58.164: đang canh
+• long 57.974: đang canh
+• long 57.784: đang canh
+• long 57.594: đang canh
+• long 57.356: đang canh
+• long 56.454: đang canh
+• short 60.396: đang canh
+• short 60.538: đang canh
+• short 60.728: đang canh
+• short 60.871: đang canh
+• short 61.156: đang canh
+• short 61.298: đang canh
+• short 61.583: đang canh
+• short 61.725: đang canh
+
+Kế hoạch chờ:
+🔴 SHORT (TP 59.582):
+   • cụm gần 60.396 (16.6M), SL 60.599 → 4.0R
+   • cụm lớn 60.728 (20.1M), SL 60.932 → 5.6R
+   • mép dải 60.728 (20.1M), SL 60.932 → 5.6R
+🟢 LONG (TP 60.305):
+   • cụm gần 59.493 (22.4M), SL 59.136 → 2.3R
+   • cụm lớn 58.164 (48.6M), SL 57.916 → 8.6R
+   • mép dải 59.493 (22.4M), SL 59.136 → 2.3R
