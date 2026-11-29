@@ -28,6 +28,7 @@ def _vn(t):
 
 def _ghi(c, state=None):
     dot_quet._them_cot(CSV, "thanh_ly_that_okx_trieu_quanh_luc_cham")
+    dot_quet._them_cot(CSV, "thanh_ly_uoc_tong_trieu")
     tl = ""
     try:
         t = dt.datetime.fromisoformat(c["t"])
@@ -41,11 +42,11 @@ def _ghi(c, state=None):
         if moi:
             f.write("cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,"
                     "mae_pct,mfe_pct,"
-                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham\n")
+                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(c['t']))},{c['phien']},{c['phia']},{c['muc']},{c['trieu']},"
                 f"{c['xu_huong']},{c['thuan']},{c['kl_tl']},{round(c['mae'], 2)},{round(c['mfe'], 2)},"
                 + ",".join("" if c["tp"][str(x)] is None else str(round(c["tp"][str(x)], 2)) for x in MUC_TP)
-                + f",{tl}\n")
+                + f",{tl},{'' if tl == '' or not (state or {}).get('tl_hs') else round(tl * state['tl_hs'], 1)}\n")
 
 
 def _cap_nhat_mot(c, b):

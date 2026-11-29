@@ -582,7 +582,9 @@ def main():
             diag.append(f"Đợt quét: lỗi lấy mua/bán chủ động — {str(e)[:100]}")
         try:
             so = tl_okx.cap_nhat(state, requests, UA, t_now)
-            diag.append(f"Thanh lý thật OKX: +{so} lệnh mới")
+            hs = tl_okx.hieu_chinh(state, os.path.join(DIR, "nhat_ky_thanh_ly_thuc.csv"), t_now)
+            diag.append(f"Thanh lý thật OKX: +{so} lệnh mới; hệ số quy ra toàn thị trường: "
+                        f"{hs if hs else 'chưa đủ dữ liệu'}")
         except Exception as e:  # noqa
             diag.append(f"Thanh lý thật OKX: lỗi — {str(e)[:100]}")
         dot_quet.cap_nhat(state, cfg, bars, b4, lambda ti, m, pr, tg: ntfy(topic, ti, m, pr, tg),

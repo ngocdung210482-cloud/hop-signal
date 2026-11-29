@@ -75,3 +75,35 @@ def tong(state, t_tu, t_den):
             lo += l_
             sh += s_
     return lo, sh
+
+
+def hieu_chinh(state, csv_path, t_now):
+    """Hệ số quy đổi OKX → toàn thị trường: so tổng thanh lý BTC 1h mọi sàn (CoinGlass, dòng mới nhất
+    của nhat_ky_thanh_ly_thuc.csv) với tổng OKX trong đúng 1 giờ đó. Giữ trung vị 15 lần gần nhất."""
+    import os
+    if not os.path.exists(csv_path):
+        return None
+    with open(csv_path, encoding="utf-8") as f:
+        dong = [x for x in f.read().splitlines() if x.strip()]
+    if len(dong) < 2:
+        return state.get("tl_hs")
+    c = dong[-1].split(",")
+    if c[0] == state.get("tl_hs_moc"):
+        return state.get("tl_hs")
+    state["tl_hs_moc"] = c[0]
+    try:
+        t_vn = dt.datetime.strptime(f"{c[0]} {t_now.year}", "%H:%M %d/%m %Y")
+        t = t_vn - dt.timedelta(hours=7)
+        cg = (float(c[2]) + float(c[3])) * 1e6
+    except Exception:  # noqa
+        return state.get("tl_hs")
+    if t_now - t > dt.timedelta(hours=2):
+        return state.get("tl_hs")
+    kq = tong(state, t - dt.timedelta(hours=1), t)
+    if not kq or sum(kq) < 200000 or cg < 1e6:        # quá ít thanh lý → hệ số không đáng tin
+        return state.get("tl_hs")
+    ds = state.setdefault("tl_hs_ds", [])
+    ds.append(round(cg / sum(kq), 2))
+    del ds[:-15]
+    state["tl_hs"] = sorted(ds)[len(ds) // 2]
+    return state["tl_hs"]

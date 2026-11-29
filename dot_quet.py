@@ -153,6 +153,7 @@ def _kl_bat_thuong(n, bars):
 
 def _ghi(n, di_xa, cfg=None):
     _them_cot(CSV, "thanh_ly_that_okx_trieu")
+    _them_cot(CSV, "thanh_ly_uoc_tong_trieu")
     moi = not os.path.exists(CSV)
     pct, usd = _oi_nhip(n, cfg or {})
     tong = round(sum(c[1] for c in n["cum"]), 1)
@@ -164,14 +165,14 @@ def _ghi(n, di_xa, cfg=None):
             f.write("dinh_day_luc_vn,phien,nhip,gia_bat_dau,dinh_day,nhip_dai_pct,so_cum_quet,"
                     "tong_trieu_usd_quet,cac_cum,oi_thay_doi_pct,oi_uoc_tinh_trieu_usd,"
                     "mua_chu_dong_pct,cvd_trieu_usd_okx,kl_so_voi_tb_24h,"
-                    "xu_huong_4h,quay_dau,quay_dau_di_xa_pct,thanh_ly_that_okx_trieu\n")
+                    "xu_huong_4h,quay_dau,quay_dau_di_xa_pct,thanh_ly_that_okx_trieu,thanh_ly_uoc_tong_trieu\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(n['t_cuc']))},{n['phien']},"
                 f"{'lên' if n['huong'] == 'len' else 'xuống'},{round(n['tu'])},{round(n['cuc'])},"
                 f"{round(abs(n['cuc'] / n['tu'] - 1) * 100, 2)},{len(n['cum'])},{tong},"
                 f"\"{' '.join(f'{c[0]}:{c[1]}M' for c in n['cum'])}\","
                 f"{'' if pct is None else round(pct, 2)},{'' if usd is None else round(usd)},"
                 f"{n.get('mua_pct', '')},{n.get('cvd', '')},{n.get('kl_tl', '')},{n['xu_huong']},"
-                f"{quay} {thuan},{di_xa},{n.get('tl_okx', '')}\n")
+                f"{quay} {thuan},{di_xa},{n.get('tl_okx', '')},{n.get('tl_tong', '')}\n")
 
 
 def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
@@ -230,8 +231,11 @@ def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
                 t_a = dt.datetime.fromisoformat(n["t_tu"]) if n.get("t_tu") else None
                 kq = tl_okx.tong(state, t_a, t_cuc + dt.timedelta(minutes=15)) if t_a else None
                 n["tl_okx"] = "" if kq is None else round((kq[1] if len_ else kq[0]) / 1e6, 2)
+                hs = state.get("tl_hs")
+                n["tl_tong"] = "" if n["tl_okx"] == "" or not hs else round(n["tl_okx"] * hs, 1)
             except Exception:  # noqa
                 n["tl_okx"] = ""
+                n["tl_tong"] = ""
             tl = _kl_bat_thuong(n, bars)
             n["kl_tl"] = "" if tl is None else round(tl, 1)
             # nhịp trước (đang chờ biết quay đầu đi xa bao nhiêu) → nay đã biết = độ dài nhịp này
@@ -246,7 +250,8 @@ def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
             if n["mua_pct"] != "":
                 oi_txt += f" Mua chủ động {n['mua_pct']}%."
             if n["tl_okx"] != "":
-                oi_txt += f" Thanh lý thật (OKX) {n['tl_okx']}M."
+                oi_txt += f" Thanh lý thật (OKX) {n['tl_okx']}M" + (
+                    f", ước tính toàn thị trường ~{n['tl_tong']}M." if n.get("tl_tong") != "" else ".")
             if n["kl_tl"] != "" and n["kl_tl"] >= 2:
                 oi_txt += f" ⚠️ Khối lượng gấp {n['kl_tl']} lần bình thường (có thể có tin)."
             tin = (f"🔄 BTC quay đầu {quay} sau khi quét {tong:.0f}M",
