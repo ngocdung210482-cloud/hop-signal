@@ -1,8 +1,8 @@
-Chạy lúc 21:53 29/11 (giờ VN)
+Chạy lúc 23:08 29/11 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.03%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.12%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: OKX Futures trả về quá ít dữ liệu
@@ -13,14 +13,14 @@ Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.bin
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 32
-CVD 1 giờ: +870 BTC (mua chủ động 56%)
-Funding: +0.0047%
+Kế hoạch chờ: đang theo dõi 38
+CVD 1 giờ: +301 BTC (mua chủ động 56%)
+Funding: +0.0049%
 
-Giá BTC: 59.965 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.03% (nguồn OKX)
-CVD 1 giờ: +870 BTC, mua chủ động 56%
-Funding: +0.0047%
+Giá BTC: 59.948 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.12% (nguồn OKX)
+CVD 1 giờ: +301 BTC, mua chủ động 56%
+Funding: +0.0049%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -32,18 +32,18 @@ Cụm đang canh:
 • long 57.629: đang canh
 • long 57.392: đang canh
 • long 57.250: đang canh
-• long 56.871: đang canh
+• long 57.013: đang canh
 • long 56.398: đang canh
 • short 60.233: đang canh
-• short 60.422: đang canh
+• short 60.564: đang canh
 • short 60.706: đang canh
 • short 61.133: đang canh
-• short 61.606: đang canh
+• short 61.748: đang canh
 
 Kế hoạch chờ:
 🔴 SHORT (TP 58.569):
-   • cụm gần 60.233 (11.8M), SL 60.482 → 6.7R
-   • cụm lớn 60.422 (20.2M), SL 60.767 → 5.4R
+   • cụm gần 60.233 (11.8M), SL 60.625 → 4.3R
+   • cụm lớn 60.564 (17.5M), SL 60.767 → 9.8R
    • mép dải 60.706 (12.8M), SL 61.194 → 4.4R
 🟢 LONG (TP 60.143):
    • cụm gần 58.481 (23.6M), SL 58.139 → 4.9R
