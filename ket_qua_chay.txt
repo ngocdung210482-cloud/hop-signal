@@ -1,27 +1,25 @@
-Chạy lúc 23:19 29/11 (giờ VN)
+Chạy lúc 23:55 29/11 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.05%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.08%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: OKX Futures trả về quá ít dữ liệu
 Nến 4h: lấy từ Binance Spot — OK (100 nến)
-Thanh lý thật OKX: +323 lệnh mới
+Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: chưa đủ dữ liệu
 Chạm cụm: đang theo dõi 9 lần chạm
 Đợt quét: nhịp len, đã quét 1 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
-Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 36
-CVD 1 giờ: +186 BTC (mua chủ động 54%)
-Funding: +0.0049%
+Kế hoạch chờ: đang theo dõi 34
+CVD 1 giờ: +16 BTC (mua chủ động 50%)
+Funding: +0.0050%
 
-Giá BTC: 59.860 (nguồn OKX Futures)
-OI 1 giờ (BTC): -0.05% (nguồn OKX)
-CVD 1 giờ: +186 BTC, mua chủ động 54%
-Funding: +0.0049%
+Giá BTC: 59.988 (nguồn OKX Futures)
+OI 1 giờ (BTC): +0.08% (nguồn OKX)
+CVD 1 giờ: +16 BTC, mua chủ động 50%
+Funding: +0.0050%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
