@@ -13,6 +13,7 @@ import datetime as dt
 import os
 
 import dot_quet
+import tl_okx
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 CSV = os.path.join(DIR, "nhat_ky_cham_cum.csv")
@@ -25,17 +26,26 @@ def _vn(t):
     return (t + VN).strftime("%H:%M %d/%m")
 
 
-def _ghi(c):
+def _ghi(c, state=None):
+    dot_quet._them_cot(CSV, "thanh_ly_that_okx_trieu_quanh_luc_cham")
+    tl = ""
+    try:
+        t = dt.datetime.fromisoformat(c["t"])
+        kq = tl_okx.tong(state or {}, t - dt.timedelta(minutes=15), t + dt.timedelta(minutes=45))
+        if kq is not None:
+            tl = round((kq[0] if c["phia"] == "long" else kq[1]) / 1e6, 2)
+    except Exception:  # noqa
+        pass
     moi = not os.path.exists(CSV)
     with open(CSV, "a", encoding="utf-8") as f:
         if moi:
             f.write("cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,"
                     "mae_pct,mfe_pct,"
-                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + "\n")
+                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(c['t']))},{c['phien']},{c['phia']},{c['muc']},{c['trieu']},"
                 f"{c['xu_huong']},{c['thuan']},{c['kl_tl']},{round(c['mae'], 2)},{round(c['mfe'], 2)},"
                 + ",".join("" if c["tp"][str(x)] is None else str(round(c["tp"][str(x)], 2)) for x in MUC_TP)
-                + "\n")
+                + f",{tl}\n")
 
 
 def _cap_nhat_mot(c, b):
@@ -102,7 +112,7 @@ def cap_nhat(state, cfg, bars, b4):
     con = []
     for c in dang:
         if bars[-1]["t"] - dt.datetime.fromisoformat(c["t"]) >= THEO_DOI:
-            _ghi(c)
+            _ghi(c, state)
         else:
             con.append(c)
     state["cc_dang"] = con

@@ -27,6 +27,7 @@ import ke_hoach as kh_cho
 import squeeze
 import dot_quet
 import cham_cum
+import tl_okx
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 MUC = os.path.join(DIR, "muc.json")
@@ -579,6 +580,11 @@ def main():
             dot_quet.ghi_taker(state, r.json()["data"], t_now)
         except Exception as e:  # noqa
             diag.append(f"Đợt quét: lỗi lấy mua/bán chủ động — {str(e)[:100]}")
+        try:
+            so = tl_okx.cap_nhat(state, requests, UA, t_now)
+            diag.append(f"Thanh lý thật OKX: +{so} lệnh mới")
+        except Exception as e:  # noqa
+            diag.append(f"Thanh lý thật OKX: lỗi — {str(e)[:100]}")
         dot_quet.cap_nhat(state, cfg, bars, b4, lambda ti, m, pr, tg: ntfy(topic, ti, m, pr, tg),
                           oi, nguon_oi)
         try:

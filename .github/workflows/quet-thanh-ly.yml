@@ -14,6 +14,7 @@ on:
       - "ke_hoach.py"
       - "dot_quet.py"
       - "cham_cum.py"
+      - "tl_okx.py"
       - ".github/workflows/quet-thanh-ly.yml"
   workflow_dispatch:
   schedule:
