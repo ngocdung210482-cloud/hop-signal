@@ -1,30 +1,30 @@
-Chạy lúc 07:58 30/11 (giờ VN)
+Chạy lúc 08:08 30/11 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.26%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.32%
 Squeeze: đang theo dõi 0 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: OKX Futures trả về quá ít dữ liệu
 Nến 4h: lấy từ Binance Spot — OK (100 nến)
-Thanh lý thật OKX: +6 lệnh mới; hệ số quy ra toàn thị trường: 4.16
+Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: 4.16
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: OKX Futures trả về quá ít dữ liệu
 Nến 1h: lấy từ Binance Spot — OK (100 nến)
-Chạm cụm: đang theo dõi 13 lần chạm
-Đợt quét: nhịp len, đã quét 1 cụm
+Chạm cụm: đang theo dõi 14 lần chạm
+Đợt quét: nhịp len, đã quét 2 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 40
-CVD 1 giờ: +122 BTC (mua chủ động 52%)
-Funding: +0.0040%
+Kế hoạch chờ: đang theo dõi 46
+CVD 1 giờ: +4 BTC (mua chủ động 50%)
+Funding: +0.0039%
 
-Giá BTC: 60.027 (nguồn OKX Futures)
-OI 1 giờ (BTC): -0.26% (nguồn OKX)
-CVD 1 giờ: +122 BTC, mua chủ động 52%
-Funding: +0.0040%
+Giá BTC: 60.166 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.32% (nguồn OKX)
+CVD 1 giờ: +4 BTC, mua chủ động 50%
+Funding: +0.0039%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -38,10 +38,19 @@ Cụm đang canh:
 • long 57.600: đang canh
 • long 57.396: đang canh
 • long 56.429: đang canh
-• short 60.196: đang canh
 • short 60.604: đang canh
 • short 61.214: đang canh
 • short 61.673: đang canh
 • short 61.825: đang canh
 • short 62.284: đang canh
 • short 62.436: đang canh
+
+Kế hoạch chờ:
+🔴 SHORT (TP 59.522):
+   • cụm gần 60.604 (31.5M), SL 61.275 → 1.6R
+   • cụm lớn 61.214 (37.8M), SL 61.735 → 3.2R
+   • mép dải 60.604 (31.5M), SL 61.275 → 1.6R
+🟢 LONG (TP 60.513):
+   • cụm gần 59.433 (47.9M), SL 58.814 → 1.7R
+   • cụm lớn 58.160 (51.5M), SL 57.898 → 9.0R
+   • mép dải 59.433 (47.9M), SL 58.814 → 1.7R
