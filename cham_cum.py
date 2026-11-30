@@ -87,7 +87,7 @@ def _ghi(c, state=None):
     dot_quet._them_cot(CSV, "thanh_ly_that_okx_trieu_quanh_luc_cham")
     dot_quet._them_cot(CSV, "thanh_ly_uoc_tong_trieu")
     for cot in ("cuoi_dai", "ngoai_dinh_day_cu", "trong_vung", "tich_luy_trieu_truoc_cum", "so_sao",
-                "sao_t1", "t1_ngay_4h_1h"):
+                "sao_t1", "t1_ngay_4h_1h", "kl_dot_bien_so_4h_truoc"):
         dot_quet._them_cot(CSV, cot)
     tl = ""
     try:
@@ -104,14 +104,14 @@ def _ghi(c, state=None):
                     "mae_pct,mfe_pct,"
                     + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu,"
                     "cuoi_dai,ngoai_dinh_day_cu,trong_vung,tich_luy_trieu_truoc_cum,so_sao,"
-                    "sao_t1,t1_ngay_4h_1h\n")
+                    "sao_t1,t1_ngay_4h_1h,kl_dot_bien_so_4h_truoc\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(c['t']))},{c['phien']},{c['phia']},{c['muc']},{c['trieu']},"
                 f"{c['xu_huong']},{c['thuan']},{c['kl_tl']},{round(c['mae'], 2)},{round(c['mfe'], 2)},"
                 + ",".join("" if c["tp"][str(x)] is None else str(round(c["tp"][str(x)], 2)) for x in MUC_TP)
                 + f",{tl},{'' if tl == '' or not (state or {}).get('tl_hs') else round(tl * state['tl_hs'], 1)},"
                 + (",".join(str(c["dd"].get(x, "")) for x in ("cuoi_dai", "dd_cu", "trong_vung", "tich_luy", "sao",
                                                                "sao_t1", "t1"))
-                   if c.get("dd") else ",,,,,,") + "\n")
+                   if c.get("dd") else ",,,,,,") + f",{c.get('kl_db', '')}" + "\n")
 
 
 def _cap_nhat_mot(c, b):
@@ -166,6 +166,8 @@ def cap_nhat(state, cfg, bars, b4):
                      "thuan": thuan, "kl_tl": round(b.get("v", 0) / tb, 1) if tb and b.get("v") else "",
                      "mae": 0.0, "mfe": 0.0, "tp": {str(x): None for x in MUC_TP},
                      "dd": dac_diem(cfg, state, phia, L)}
+                db = dot_quet.kl_dot_bien(bars, b["t"], b["t"])
+                c["kl_db"] = "" if db is None else round(db, 1)
                 # nến chạm: phần đi ngược tính đủ, phần quay đầu chỉ tính tới giá đóng (thận trọng)
                 nguoc = (L - b["l"]) / L * 100 if phia == "long" else (b["h"] - L) / L * 100
                 c["mae"] = max(0.0, nguoc)

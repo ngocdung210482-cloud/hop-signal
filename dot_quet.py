@@ -141,6 +141,17 @@ def _taker_nhip(state, n):
     return mua / (mua + ban) * 100, (mua - ban) / 1e6
 
 
+def kl_dot_bien(bars, t_tu, t_den):
+    """Khối lượng ĐỘT BIẾN tức thời: nến 15m lớn nhất trong [t_tu, t_den] so với trung vị
+    16 nến 15m (4 giờ) ngay TRƯỚC t_tu. ≥2 nghĩa là đang bình thường thì tự nhiên có lực lớn đổ vào."""
+    truoc = [b.get("v", 0) for b in bars if b["t"] < t_tu and b.get("v")][-16:]
+    trong = [b.get("v", 0) for b in bars if t_tu <= b["t"] <= t_den and b.get("v")]
+    if len(truoc) < 8 or not trong:
+        return None
+    tv = sorted(truoc)[len(truoc) // 2]
+    return max(trong) / tv if tv else None
+
+
 def _kl_bat_thuong(n, bars):
     """Khối lượng trung bình mỗi nến 15m trong nhịp ÷ trung bình 24 giờ (>2 = bất thường, có thể có tin)."""
     if not n.get("nen_cuc") or not n.get("vol_cuc"):
@@ -154,6 +165,7 @@ def _kl_bat_thuong(n, bars):
 def _ghi(n, di_xa, cfg=None):
     _them_cot(CSV, "thanh_ly_that_okx_trieu")
     _them_cot(CSV, "thanh_ly_uoc_tong_trieu")
+    _them_cot(CSV, "kl_dot_bien_so_4h_truoc")
     moi = not os.path.exists(CSV)
     pct, usd = _oi_nhip(n, cfg or {})
     tong = round(sum(c[1] for c in n["cum"]), 1)
@@ -165,14 +177,14 @@ def _ghi(n, di_xa, cfg=None):
             f.write("dinh_day_luc_vn,phien,nhip,gia_bat_dau,dinh_day,nhip_dai_pct,so_cum_quet,"
                     "tong_trieu_usd_quet,cac_cum,oi_thay_doi_pct,oi_uoc_tinh_trieu_usd,"
                     "mua_chu_dong_pct,cvd_trieu_usd_okx,kl_so_voi_tb_24h,"
-                    "xu_huong_4h,quay_dau,quay_dau_di_xa_pct,thanh_ly_that_okx_trieu,thanh_ly_uoc_tong_trieu\n")
+                    "xu_huong_4h,quay_dau,quay_dau_di_xa_pct,thanh_ly_that_okx_trieu,thanh_ly_uoc_tong_trieu,kl_dot_bien_so_4h_truoc\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(n['t_cuc']))},{n['phien']},"
                 f"{'lên' if n['huong'] == 'len' else 'xuống'},{round(n['tu'])},{round(n['cuc'])},"
                 f"{round(abs(n['cuc'] / n['tu'] - 1) * 100, 2)},{len(n['cum'])},{tong},"
                 f"\"{' '.join(f'{c[0]}:{c[1]}M' for c in n['cum'])}\","
                 f"{'' if pct is None else round(pct, 2)},{'' if usd is None else round(usd)},"
                 f"{n.get('mua_pct', '')},{n.get('cvd', '')},{n.get('kl_tl', '')},{n['xu_huong']},"
-                f"{quay} {thuan},{di_xa},{n.get('tl_okx', '')},{n.get('tl_tong', '')}\n")
+                f"{quay} {thuan},{di_xa},{n.get('tl_okx', '')},{n.get('tl_tong', '')},{n.get('kl_db', '')}\n")
 
 
 def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
@@ -238,6 +250,11 @@ def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
                 n["tl_tong"] = ""
             tl = _kl_bat_thuong(n, bars)
             n["kl_tl"] = "" if tl is None else round(tl, 1)
+            try:
+                db = kl_dot_bien(bars, dt.datetime.fromisoformat(n["t_tu"]), t_cuc) if n.get("t_tu") else None
+            except Exception:  # noqa
+                db = None
+            n["kl_db"] = "" if db is None else round(db, 1)
             # nhịp trước (đang chờ biết quay đầu đi xa bao nhiêu) → nay đã biết = độ dài nhịp này
             if n.get("cho_di_xa"):
                 _ghi(n["cho_di_xa"], round(abs(n["cuc"] / n["tu"] - 1) * 100, 2), cfg)
@@ -252,8 +269,8 @@ def cap_nhat(state, cfg, bars, b4, ntfy, oi=None, nguon_oi=None):
             if n["tl_okx"] != "":
                 oi_txt += f" Thanh lý thật (OKX) {n['tl_okx']}M" + (
                     f", ước tính toàn thị trường ~{n['tl_tong']}M." if n.get("tl_tong") != "" else ".")
-            if n["kl_tl"] != "" and n["kl_tl"] >= 2:
-                oi_txt += f" ⚠️ Khối lượng gấp {n['kl_tl']} lần bình thường (có thể có tin)."
+            if n["kl_db"] != "" and n["kl_db"] >= 2:
+                oi_txt += f" ⚠️ Khối lượng đột biến gấp {n['kl_db']} lần so với 4 giờ trước (có thể có tin)."
             tin = (f"🔄 BTC quay đầu {quay} sau khi quét {tong:.0f}M",
                    f"{'Đỉnh' if len_ else 'Đáy'} {_f(n['cuc'])} lúc {_vn(t_cuc)} (phiên {n['phien']}), "
                    f"nhịp {abs(n['cuc'] / n['tu'] - 1) * 100:.1f}%, quét {len(n['cum'])} cụm.{oi_txt}\n"
