@@ -378,6 +378,7 @@ def xu_ly_nen(cfg, state, b, oi_ch, gui):
                                    else f"⬆️ Giá đang xuyên cụm short {fmt(L)}{tien}"),
                     f"Nến 15m lúc {gio_vn(t)} {'thấp' if phia == 'long' else 'cao'} {fmt(cuc)}, "
                     f"đóng {fmt(b['c'])} — chưa rút lại.\n"
+                    f"Mốc: {cham_cum.mo_ta(cham_cum.dac_diem(cfg, state, phia, L))}.\n"
                     f"Bot chờ tối đa 1 giờ: đóng lại bên kia mức → báo 🧹 quét + rút râu; "
                     f"không rút → báo xuyên hẳn.", 3, ["warning"], L, b["c"])
         elif s["tt"] == "duoi":
@@ -589,6 +590,12 @@ def main():
             diag.append(f"Thanh lý thật OKX: lỗi — {str(e)[:100]}")
         dot_quet.cap_nhat(state, cfg, bars, b4, lambda ti, m, pr, tg: ntfy(topic, ti, m, pr, tg),
                           oi, nguon_oi)
+        try:
+            _, b1 = lay_nen("1h")
+            b1 = [x for x in b1 if x["t"] + dt.timedelta(hours=1) <= t_now]
+            cham_cum.ghi_dinh_day_1h(state, b1)
+        except Exception as e:  # noqa
+            diag.append(f"Đỉnh/đáy 1H: lỗi — {str(e)[:100]}")
         try:
             cham_cum.cap_nhat(state, cfg, bars, b4)
             diag.append(f"Chạm cụm: đang theo dõi {len(state.get('cc_dang', []))} lần chạm")

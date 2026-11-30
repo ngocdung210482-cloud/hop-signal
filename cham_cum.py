@@ -26,9 +26,55 @@ def _vn(t):
     return (t + VN).strftime("%H:%M %d/%m")
 
 
+def ghi_dinh_day_1h(state, b1):
+    """Lưu đỉnh/đáy 1H của ~3 ngày gần nhất (nến có râu cao/thấp nhất trong 3 nến mỗi bên)."""
+    dinh, day = [], []
+    for j in range(3, len(b1) - 3):
+        if all(b1[j]["h"] >= b1[k]["h"] for k in range(j - 3, j + 4) if k != j):
+            dinh.append(b1[j]["h"])
+        if all(b1[j]["l"] <= b1[k]["l"] for k in range(j - 3, j + 4) if k != j):
+            day.append(b1[j]["l"])
+    state["dd1h"] = {"dinh": dinh[-12:], "day": day[-12:]}
+
+
+def dac_diem(cfg, state, phia, L):
+    """Đặc điểm của 1 cụm để đánh giá mốc mạnh/yếu (ghi nhật ký để kiểm chứng):
+       cuoi_dai : sau cụm này (đi tiếp 0,5%) không còn cụm nào cùng phía → hết nhiên liệu
+       dd_cu    : cụm nằm ngay ngoài đáy/đỉnh 1H cũ (trong 0,4%) → thanh lý + cắt lỗ chồng lên nhau
+       trong_vung: trùng vùng bò/gấu bạn vẽ (±0,2%)
+       tich_luy : tổng triệu USD cụm đã bị quét trong nhịp hiện tại tính tới cụm này"""
+    k = "cum_long_duoi_gia" if phia == "long" else "cum_short_tren_gia"
+    ds = cfg.get(k, [])
+    xa = [m for m in ds if (m < L if phia == "long" else m > L) and abs(m / L - 1) * 100 <= 0.5]
+    cuoi_dai = not xa
+    dd = state.get("dd1h", {}).get("day" if phia == "long" else "dinh", [])
+    # cụm nằm ngoài mốc cũ (dưới đáy cũ với long, trên đỉnh cũ với short), cách ≤ 0,4%
+    dd_cu = any(0 <= ((x - L) if phia == "long" else (L - x)) / L * 100 <= 0.4 for x in dd)
+    trong_vung = any(v["tu"] * 0.998 <= L <= v["den"] * 1.002 for v in cfg.get("vung", []))
+    n = state.get("dq_nhip") or {}
+    dung_huong = (n.get("huong") == "xuong") if phia == "long" else (n.get("huong") == "len")
+    tich_luy = round(sum(c[1] for c in n.get("cum", [])), 1) if dung_huong else 0.0
+    sao = sum([cuoi_dai, dd_cu, trong_vung])
+    return {"cuoi_dai": cuoi_dai, "dd_cu": dd_cu, "trong_vung": trong_vung,
+            "tich_luy": tich_luy, "sao": sao}
+
+
+def mo_ta(d):
+    ds = []
+    if d["cuoi_dai"]:
+        ds.append("cụm cuối dải (sau đó trống)")
+    if d["dd_cu"]:
+        ds.append("ngay ngoài đỉnh/đáy 1H cũ")
+    if d["trong_vung"]:
+        ds.append("trùng vùng bò/gấu")
+    return ("⭐" * d["sao"] + " " + ", ".join(ds)) if ds else "mốc thường (còn cụm phía sau)"
+
+
 def _ghi(c, state=None):
     dot_quet._them_cot(CSV, "thanh_ly_that_okx_trieu_quanh_luc_cham")
     dot_quet._them_cot(CSV, "thanh_ly_uoc_tong_trieu")
+    for cot in ("cuoi_dai", "ngoai_dinh_day_cu", "trong_vung", "tich_luy_trieu_truoc_cum", "so_sao"):
+        dot_quet._them_cot(CSV, cot)
     tl = ""
     try:
         t = dt.datetime.fromisoformat(c["t"])
@@ -42,11 +88,14 @@ def _ghi(c, state=None):
         if moi:
             f.write("cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,"
                     "mae_pct,mfe_pct,"
-                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu\n")
+                    + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu,"
+                    "cuoi_dai,ngoai_dinh_day_cu,trong_vung,tich_luy_trieu_truoc_cum,so_sao\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(c['t']))},{c['phien']},{c['phia']},{c['muc']},{c['trieu']},"
                 f"{c['xu_huong']},{c['thuan']},{c['kl_tl']},{round(c['mae'], 2)},{round(c['mfe'], 2)},"
                 + ",".join("" if c["tp"][str(x)] is None else str(round(c["tp"][str(x)], 2)) for x in MUC_TP)
-                + f",{tl},{'' if tl == '' or not (state or {}).get('tl_hs') else round(tl * state['tl_hs'], 1)}\n")
+                + f",{tl},{'' if tl == '' or not (state or {}).get('tl_hs') else round(tl * state['tl_hs'], 1)},"
+                + (",".join(str(c["dd"][x]) for x in ("cuoi_dai", "dd_cu", "trong_vung", "tich_luy", "sao"))
+                   if c.get("dd") else ",,,,") + "\n")
 
 
 def _cap_nhat_mot(c, b):
@@ -99,7 +148,8 @@ def cap_nhat(state, cfg, bars, b4):
                 c = {"phia": phia, "muc": L, "trieu": tien[j] if j < len(tien) else "",
                      "t": b["t"].isoformat(), "phien": dot_quet.phien(b["t"]), "xu_huong": xh,
                      "thuan": thuan, "kl_tl": round(b.get("v", 0) / tb, 1) if tb and b.get("v") else "",
-                     "mae": 0.0, "mfe": 0.0, "tp": {str(x): None for x in MUC_TP}}
+                     "mae": 0.0, "mfe": 0.0, "tp": {str(x): None for x in MUC_TP},
+                     "dd": dac_diem(cfg, state, phia, L)}
                 # nến chạm: phần đi ngược tính đủ, phần quay đầu chỉ tính tới giá đóng (thận trọng)
                 nguoc = (L - b["l"]) / L * 100 if phia == "long" else (b["h"] - L) / L * 100
                 c["mae"] = max(0.0, nguoc)
