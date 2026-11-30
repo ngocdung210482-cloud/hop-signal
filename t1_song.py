@@ -17,6 +17,7 @@ def xu_huong(bars, chi_tiet=False):
     tim = None                         # "day" hoặc "dinh": đang tìm loại nào tiếp theo
     i_lo = i_hi = 0                    # nến ứng viên đáy/đỉnh
     xh, moc = None, None               # xu hướng và mốc gốc để đổi xu hướng
+    dau_tien = None                    # loại mốc xác nhận đầu tiên ("dinh"/"day")
     for j in range(1, len(bars)):
         b = bars[j]
         # cập nhật ứng viên
@@ -28,10 +29,12 @@ def xu_huong(bars, chi_tiet=False):
         if tim in (None, "day") and j > i_lo and b["c"] > bars[i_lo]["h"]:
             day.append(bars[i_lo]["l"])
             tim, i_hi = "dinh", j
+            dau_tien = dau_tien or "day"
         # xác nhận đỉnh
         elif tim in (None, "dinh") and j > i_hi and b["c"] < bars[i_hi]["l"]:
             dinh.append(bars[i_hi]["h"])
             tim, i_lo = "day", j
+            dau_tien = dau_tien or "dinh"
         # xu hướng
         if xh is None:
             if dinh and b["c"] > dinh[-1]:
@@ -40,6 +43,10 @@ def xu_huong(bars, chi_tiet=False):
             elif day and b["c"] < day[-1]:
                 xh = "giảm"
                 moc = max(dinh) if dinh else b["h"]
+            elif dinh and day:
+                # chưa phá mốc nào: lấy hướng của sóng đầu tiên (đỉnh trước rồi tới đáy = sóng giảm)
+                xh = "giảm" if dau_tien == "dinh" else "tăng"
+                moc = max(dinh) if xh == "giảm" else min(day)
         elif xh == "giảm":
             if dinh:
                 moc = max(moc, dinh[-1]) if moc is not None else dinh[-1]
