@@ -15,6 +15,7 @@ on:
       - "dot_quet.py"
       - "cham_cum.py"
       - "tl_okx.py"
+      - "t1_song.py"
       - ".github/workflows/quet-thanh-ly.yml"
   workflow_dispatch:
   schedule:

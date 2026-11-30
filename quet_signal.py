@@ -28,6 +28,7 @@ import squeeze
 import dot_quet
 import cham_cum
 import tl_okx
+import t1_song
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 MUC = os.path.join(DIR, "muc.json")
@@ -594,6 +595,11 @@ def main():
             _, b1 = lay_nen("1h")
             b1 = [x for x in b1 if x["t"] + dt.timedelta(hours=1) <= t_now]
             cham_cum.ghi_dinh_day_1h(state, b1)
+            _, bd = lay_nen("1d")
+            bd = [x for x in bd if x["t"] + dt.timedelta(days=1) <= t_now]
+            state["t1"] = {"ngay": t1_song.xu_huong(bd), "4h": t1_song.xu_huong(b4),
+                           "1h": t1_song.xu_huong(b1)}
+            diag.append(f"Sóng T1: Ngày {state['t1']['ngay']}, 4H {state['t1']['4h']}, 1H {state['t1']['1h']}")
         except Exception as e:  # noqa
             diag.append(f"Đỉnh/đáy 1H: lỗi — {str(e)[:100]}")
         try:

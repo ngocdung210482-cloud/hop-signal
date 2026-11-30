@@ -54,9 +54,18 @@ def dac_diem(cfg, state, phia, L):
     n = state.get("dq_nhip") or {}
     dung_huong = (n.get("huong") == "xuong") if phia == "long" else (n.get("huong") == "len")
     tich_luy = round(sum(c[1] for c in n.get("cum", [])), 1) if dung_huong else 0.0
-    sao = sum([cuoi_dai, dd_cu, trong_vung])
+    t1 = state.get("t1") or {}
+    huong = "tăng" if phia == "long" else "giảm"
+    if t1 and all(t1.get(k) == huong for k in ("ngay", "4h", "1h")):
+        sao_t1 = 2
+    elif t1 and t1.get("4h") == huong and t1.get("1h") == huong:
+        sao_t1 = 1
+    else:
+        sao_t1 = 0
+    t1_txt = "/".join(t1.get(k, "?") for k in ("ngay", "4h", "1h")) if t1 else ""
+    sao = sum([cuoi_dai, dd_cu, trong_vung]) + sao_t1
     return {"cuoi_dai": cuoi_dai, "dd_cu": dd_cu, "trong_vung": trong_vung,
-            "tich_luy": tich_luy, "sao": sao}
+            "tich_luy": tich_luy, "sao_t1": sao_t1, "t1": t1_txt, "sao": sao}
 
 
 def mo_ta(d):
@@ -67,13 +76,18 @@ def mo_ta(d):
         ds.append("ngay ngoài đỉnh/đáy 1H cũ")
     if d["trong_vung"]:
         ds.append("trùng vùng bò/gấu")
+    if d.get("sao_t1") == 2:
+        ds.append("thuận sóng T1 cả Ngày/4H/1H")
+    elif d.get("sao_t1") == 1:
+        ds.append("thuận sóng T1 4H/1H")
     return ("⭐" * d["sao"] + " " + ", ".join(ds)) if ds else "mốc thường (còn cụm phía sau)"
 
 
 def _ghi(c, state=None):
     dot_quet._them_cot(CSV, "thanh_ly_that_okx_trieu_quanh_luc_cham")
     dot_quet._them_cot(CSV, "thanh_ly_uoc_tong_trieu")
-    for cot in ("cuoi_dai", "ngoai_dinh_day_cu", "trong_vung", "tich_luy_trieu_truoc_cum", "so_sao"):
+    for cot in ("cuoi_dai", "ngoai_dinh_day_cu", "trong_vung", "tich_luy_trieu_truoc_cum", "so_sao",
+                "sao_t1", "t1_ngay_4h_1h"):
         dot_quet._them_cot(CSV, cot)
     tl = ""
     try:
@@ -89,13 +103,15 @@ def _ghi(c, state=None):
             f.write("cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,"
                     "mae_pct,mfe_pct,"
                     + ",".join(f"mae_truoc_tp_{x}" for x in MUC_TP) + ",thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu,"
-                    "cuoi_dai,ngoai_dinh_day_cu,trong_vung,tich_luy_trieu_truoc_cum,so_sao\n")
+                    "cuoi_dai,ngoai_dinh_day_cu,trong_vung,tich_luy_trieu_truoc_cum,so_sao,"
+                    "sao_t1,t1_ngay_4h_1h\n")
         f.write(f"{_vn(dt.datetime.fromisoformat(c['t']))},{c['phien']},{c['phia']},{c['muc']},{c['trieu']},"
                 f"{c['xu_huong']},{c['thuan']},{c['kl_tl']},{round(c['mae'], 2)},{round(c['mfe'], 2)},"
                 + ",".join("" if c["tp"][str(x)] is None else str(round(c["tp"][str(x)], 2)) for x in MUC_TP)
                 + f",{tl},{'' if tl == '' or not (state or {}).get('tl_hs') else round(tl * state['tl_hs'], 1)},"
-                + (",".join(str(c["dd"][x]) for x in ("cuoi_dai", "dd_cu", "trong_vung", "tich_luy", "sao"))
-                   if c.get("dd") else ",,,,") + "\n")
+                + (",".join(str(c["dd"].get(x, "")) for x in ("cuoi_dai", "dd_cu", "trong_vung", "tich_luy", "sao",
+                                                               "sao_t1", "t1"))
+                   if c.get("dd") else ",,,,,,") + "\n")
 
 
 def _cap_nhat_mot(c, b):
