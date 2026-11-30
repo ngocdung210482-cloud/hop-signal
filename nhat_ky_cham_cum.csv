@@ -1,4 +1,4 @@
-cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,mae_pct,mfe_pct,mae_truoc_tp_0.5,mae_truoc_tp_1.0,mae_truoc_tp_1.5,mae_truoc_tp_2.0,mae_truoc_tp_3.0,thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu
+cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,mae_pct,mfe_pct,mae_truoc_tp_0.5,mae_truoc_tp_1.0,mae_truoc_tp_1.5,mae_truoc_tp_2.0,mae_truoc_tp_3.0,thanh_ly_that_okx_trieu_quanh_luc_cham,thanh_ly_uoc_tong_trieu,cuoi_dai,ngoai_dinh_day_cu,trong_vung,tich_luy_trieu_truoc_cum,so_sao
 12:45 28/11,Á,long,59631,28.7,giảm,ngược,0.8,1.22,0.43,,,,,
 14:00 28/11,Âu,long,59360,33.7,giảm,ngược,3.3,0.77,0.82,0.34,,,,
 17:45 28/11,Âu,long,59089,41.5,giảm,ngược,1.4,0.31,1.01,0.12,0.31,,,
@@ -8,3 +8,6 @@ cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,ma
 15:15 29/11,Âu,long,58427,16.6,giảm,ngược,15.8,0.41,4.38,0.13,0.41,0.41,0.41,0.41,,
 17:15 29/11,Âu,long,58289,34.3,giảm,ngược,5.6,0.17,4.63,0.17,0.17,0.17,0.17,0.17,0.0,0.0
 18:30 29/11,Âu,short,59108,29.6,giảm,thuận,4.6,3.18,0.74,0.11,,,,,0.0,0.0
+20:15 29/11,Mỹ,short,59334,57.4,giảm,thuận,11.1,2.79,1.02,2.79,2.79,,,,1.46,6.1,,,,,
+20:15 29/11,Mỹ,short,59651,23.6,giảm,thuận,11.1,2.24,1.55,2.24,2.24,2.24,,,1.46,6.1,,,,,
+20:15 29/11,Mỹ,short,59968,47.8,giảm,thuận,11.1,1.7,2.07,0.2,0.2,1.7,1.7,,1.46,6.1,,,,,
