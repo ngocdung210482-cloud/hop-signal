@@ -18,6 +18,18 @@
       "loai": "gau",
       "tu": 60442,
       "den": 61300
+    },
+    {
+      "ten": "Vùng bò 4H (đóng cửa 59.065)",
+      "loai": "bo",
+      "tu": 58727,
+      "den": 59065
+    },
+    {
+      "ten": "Vùng bò 4H (đóng cửa 58.309)",
+      "loai": "bo",
+      "tu": 58189,
+      "den": 58309
     }
   ],
   "cum_long_duoi_gia": [
