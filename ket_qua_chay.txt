@@ -1,12 +1,12 @@
-Chạy lúc 02:08 01/12 (giờ VN)
+Chạy lúc 03:08 01/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.81%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.75%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: 4.16
+Thanh lý thật OKX: +33 lệnh mới; hệ số quy ra toàn thị trường: 4.16
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -17,20 +17,20 @@ Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.bin
 Nến 1h: lấy từ Binance Spot — OK (599 nến)
 Sóng T1: Ngày giảm, 4H giảm, 1H giảm
   T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 64603) · sóng lớn giảm (mốc gốc 87396)
-  T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 61000) · sóng lớn giảm (mốc gốc 74811)
+  T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 61000) · sóng lớn giảm (mốc gốc 61000)
   T1 1H: 599 nến · sóng nhỏ giảm (đổi khi vượt 59930) · sóng lớn giảm (mốc gốc 59930)
 Chạm cụm: đang theo dõi 9 lần chạm
-Đợt quét: nhịp xuong, đã quét 2 cụm
+Đợt quét: nhịp xuong, đã quét 3 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 73
-CVD 1 giờ: -793 BTC (mua chủ động 45%)
-Funding: +0.0021%
+Kế hoạch chờ: đang theo dõi 70
+CVD 1 giờ: -578 BTC (mua chủ động 45%)
+Funding: +0.0013%
 
-Giá BTC: 58.249 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.81% (nguồn OKX)
-CVD 1 giờ: -793 BTC, mua chủ động 45%
-Funding: +0.0021%
+Giá BTC: 58.064 (nguồn OKX Futures)
+OI 1 giờ (BTC): +0.75% (nguồn OKX)
+CVD 1 giờ: -578 BTC, mua chủ động 45%
+Funding: +0.0013%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -38,29 +38,29 @@ Vùng:
 • Vùng bò 4H (đóng cửa 59.065) 58.727–59.065
 • Vùng bò 4H (đóng cửa 58.309) 58.189–58.309
 Cụm đang canh:
-• long 58.199: đang canh
-• long 58.002: đang canh
-• long 57.804: đang canh
-• long 57.656: đang canh
-• long 57.409: đang canh
-• long 57.212: đang canh
-• long 56.521: đang canh
-• long 56.076: đang canh
-• short 58.989: đang canh
-• short 59.137: đang canh
-• short 59.483: đang canh
-• short 59.730: đang canh
-• short 59.878: đang canh
-• short 60.026: đang canh
-• short 60.224: đang canh
-• short 60.964: đang canh
+• long 58.012: đang canh
+• long 57.812: đang canh
+• long 57.411: đang canh
+• long 57.211: đang canh
+• long 56.911: đang canh
+• long 56.611: đang canh
+• long 56.260: đang canh
+• long 56.060: đang canh
+• short 58.963: đang canh
+• short 59.163: đang canh
+• short 59.463: đang canh
+• short 59.713: đang canh
+• short 59.863: đang canh
+• short 60.013: đang canh
+• short 60.214: đang canh
+• short 60.464: đang canh
 
 Kế hoạch chờ:
-🔴 SHORT (TP 58.286):
-   • cụm gần 58.989 (79.6M), SL 59.196 → 3.4R
-   • cụm lớn 58.989 (79.6M), SL 59.196 → 3.4R
-   • mép dải 60.026 (78.9M), SL 60.284 → 6.7R
-🟢 LONG (TP 58.901):
-   • cụm gần 58.199 (45.3M), SL 57.944 → 2.8R
-   • cụm lớn 58.002 (81.8M), SL 57.746 → 3.5R
-   • mép dải 57.804 (66.3M), SL 57.598 → 5.3R
+🔴 SHORT (TP 58.099):
+   • cụm gần 58.963 (79.6M), SL 59.222 → 3.3R
+   • cụm lớn 58.963 (79.6M), SL 59.222 → 3.3R
+   • mép dải 60.013 (62.0M), SL 60.274 → 7.3R
+🟢 LONG (TP 58.875):
+   • cụm gần 58.012 (81.8M), SL 57.754 → 3.3R
+   • cụm lớn 58.012 (81.8M), SL 57.754 → 3.3R
+   • mép dải 57.812 (60.6M), SL 57.354 → 2.3R
