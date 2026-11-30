@@ -1,13 +1,16 @@
-Chạy lúc 07:54 30/11 (giờ VN)
+Chạy lúc 07:58 30/11 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.45%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.26%
 Squeeze: đang theo dõi 0 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: OKX Futures trả về quá ít dữ liệu
 Nến 4h: lấy từ Binance Spot — OK (100 nến)
-Thanh lý thật OKX: +2 lệnh mới; hệ số quy ra toàn thị trường: 4.16
+Thanh lý thật OKX: +6 lệnh mới; hệ số quy ra toàn thị trường: 4.16
+Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
+Nến 1h: OKX Futures trả về quá ít dữ liệu
+Nến 1h: lấy từ Binance Spot — OK (100 nến)
 Chạm cụm: đang theo dõi 13 lần chạm
 Đợt quét: nhịp len, đã quét 1 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
@@ -15,12 +18,12 @@ Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Kế hoạch chờ: đang theo dõi 40
-CVD 1 giờ: +202 BTC (mua chủ động 52%)
+CVD 1 giờ: +122 BTC (mua chủ động 52%)
 Funding: +0.0040%
 
 Giá BTC: 60.027 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.45% (nguồn OKX)
-CVD 1 giờ: +202 BTC, mua chủ động 52%
+OI 1 giờ (BTC): -0.26% (nguồn OKX)
+CVD 1 giờ: +122 BTC, mua chủ động 52%
 Funding: +0.0040%
 
 Vùng:
@@ -42,13 +45,3 @@ Cụm đang canh:
 • short 61.825: đang canh
 • short 62.284: đang canh
 • short 62.436: đang canh
-
-Kế hoạch chờ:
-🔴 SHORT (TP 59.522):
-   • cụm gần 60.196 (10.0M), SL 60.665 → 1.4R — chỉ ghi nhật ký
-   • cụm lớn 61.214 (37.8M), SL 61.735 → 3.2R
-   • mép dải 60.604 (31.5M), SL 61.275 → 1.6R
-🟢 LONG (TP 60.106):
-   • cụm gần 59.433 (47.9M), SL 58.814 → 1.1R — chỉ ghi nhật ký
-   • cụm lớn 58.160 (51.5M), SL 57.898 → 7.4R
-   • mép dải 59.433 (47.9M), SL 58.814 → 1.1R — chỉ ghi nhật ký
