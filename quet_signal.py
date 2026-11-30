@@ -600,6 +600,8 @@ def main():
             state["t1"] = {"ngay": t1_song.xu_huong(bd), "4h": t1_song.xu_huong(b4),
                            "1h": t1_song.xu_huong(b1)}
             diag.append(f"Sóng T1: Ngày {state['t1']['ngay']}, 4H {state['t1']['4h']}, 1H {state['t1']['1h']}")
+            for ten_, bb_ in (("Ngày", bd), ("4H", b4), ("1H", b1)):
+                diag.append(f"  T1 {ten_}: {t1_song.xu_huong(bb_, True)[1]}")
         except Exception as e:  # noqa
             diag.append(f"Đỉnh/đáy 1H: lỗi — {str(e)[:100]}")
         try:

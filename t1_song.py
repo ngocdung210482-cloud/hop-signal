@@ -10,9 +10,9 @@ Trả về "tăng" / "giảm" / "chưa rõ".
 """
 
 
-def xu_huong(bars):
+def xu_huong(bars, chi_tiet=False):
     if len(bars) < 10:
-        return "chưa rõ"
+        return ("chưa rõ", f"chỉ {len(bars)} nến") if chi_tiet else "chưa rõ"
     dinh, day = [], []                 # đỉnh/đáy đã xác nhận (giá)
     tim = None                         # "day" hoặc "dinh": đang tìm loại nào tiếp theo
     i_lo = i_hi = 0                    # nến ứng viên đáy/đỉnh
@@ -52,4 +52,6 @@ def xu_huong(bars):
             if moc is not None and b["c"] < moc:
                 xh = "giảm"
                 moc = max(dinh[-3:]) if dinh else b["h"]
+    if chi_tiet:
+        return xh or "chưa rõ", f"{len(bars)} nến, đỉnh {[round(x) for x in dinh[-3:]]}, đáy {[round(x) for x in day[-3:]]}, mốc {round(moc) if moc else None}"
     return xh or "chưa rõ"
