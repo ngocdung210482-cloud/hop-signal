@@ -62,8 +62,8 @@ def fmt(x):
 
 
 # ═════════════ DỮ LIỆU ═════════════
-def _bars_binance(url, khung="15m"):
-    r = requests.get(url, params={"symbol": "BTCUSDT", "interval": khung, "limit": 100},
+def _bars_binance(url, khung="15m", so=100):
+    r = requests.get(url, params={"symbol": "BTCUSDT", "interval": khung, "limit": so},
                      timeout=20, headers=UA)
     r.raise_for_status()
     out = []
@@ -75,8 +75,9 @@ def _bars_binance(url, khung="15m"):
 
 
 def _bars_okx(khung="15m"):
+    bar = khung if khung.endswith("m") else khung[:-1] + khung[-1].upper()   # OKX: 1H, 4H, 1D
     r = requests.get("https://www.okx.com/api/v5/market/candles",
-                     params={"instId": "BTC-USDT-SWAP", "bar": khung, "limit": 100},
+                     params={"instId": "BTC-USDT-SWAP", "bar": bar, "limit": 100},
                      timeout=20, headers=UA)
     r.raise_for_status()
     d = r.json()["data"]
@@ -88,9 +89,13 @@ def _bars_okx(khung="15m"):
     return out
 
 
-def lay_nen(khung="15m"):
-    do_dai = dt.timedelta(minutes=int(khung[:-1]))
+def lay_nen(khung="15m", so=100):
+    don_vi = {"m": 1, "h": 60, "d": 1440}[khung[-1]]
+    do_dai = dt.timedelta(minutes=int(khung[:-1]) * don_vi)
     nguon = [
+        ("Binance Futures", lambda: _bars_binance("https://fapi.binance.com/fapi/v1/klines", khung, so)),
+        ("Binance Spot", lambda: _bars_binance("https://data-api.binance.vision/api/v3/klines", khung, so)),
+    ] if so > 100 else [
         ("Binance Futures", lambda: _bars_binance("https://fapi.binance.com/fapi/v1/klines", khung)),
         ("OKX Futures", lambda: _bars_okx(khung)),
         ("Binance Spot", lambda: _bars_binance("https://data-api.binance.vision/api/v3/klines", khung)),
@@ -595,8 +600,10 @@ def main():
             _, b1 = lay_nen("1h")
             b1 = [x for x in b1 if x["t"] + dt.timedelta(hours=1) <= t_now]
             cham_cum.ghi_dinh_day_1h(state, b1)
-            _, bd = lay_nen("1d")
-            bd = [x for x in bd if x["t"] + dt.timedelta(days=1) <= t_now]
+            _, bd = lay_nen("1d", 400)
+            _, b4d = lay_nen("4h", 600)        # T1 cần lịch sử dài để tìm đúng đỉnh/đáy gốc
+            _, b1d = lay_nen("1h", 600)
+            b4, b1 = b4d, b1d
             state["t1"] = {"ngay": t1_song.xu_huong(bd), "4h": t1_song.xu_huong(b4),
                            "1h": t1_song.xu_huong(b1)}
             diag.append(f"Sóng T1: Ngày {state['t1']['ngay']}, 4H {state['t1']['4h']}, 1H {state['t1']['1h']}")
