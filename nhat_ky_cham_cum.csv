@@ -38,3 +38,6 @@ cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,ma
 05:00 01/12,Ngoài giờ (3h–7h),short,59176,73.6,giảm,thuận,1.1,3.57,0.71,0.48,,,,,0.61,4.4,True,False,True,153.2,4,2,giảm/giảm/giảm,1.0
 06:00 01/12,Ngoài giờ (3h–7h),short,59531,64.5,giảm,thuận,1.8,3.28,0.5,0.43,,,,,1.06,7.7,False,True,False,64.5,3,2,giảm/giảm/giảm,1.8
 06:15 01/12,Ngoài giờ (3h–7h),short,59734,64.1,giảm,thuận,0.9,2.93,0.84,0.09,,,,,0.91,6.6,False,True,False,128.6,3,2,giảm/giảm/giảm,0.8
+09:15 01/12,Á,short,59988,73.5,giảm,thuận,5.6,2.5,0.0,,,,,,2.37,17.2,False,True,False,0.0,3,2,giảm/giảm/giảm,7.7
+09:15 01/12,Á,short,60140,37.8,giảm,thuận,5.6,2.24,0.1,,,,,,2.37,17.2,False,False,False,0.0,2,2,giảm/giảm/giảm,7.7
+09:15 01/12,Á,short,60292,37.1,giảm,thuận,5.6,1.98,0.35,,,,,,2.37,17.2,True,True,False,0.0,4,2,giảm/giảm/giảm,7.7
