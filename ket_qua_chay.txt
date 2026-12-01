@@ -1,12 +1,12 @@
-Chạy lúc 09:53 01/12 (giờ VN)
+Chạy lúc 10:23 01/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.64%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.59%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +17 lệnh mới; hệ số quy ra toàn thị trường: 6.77
+Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: 7.24
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -15,24 +15,24 @@ Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.bin
 Nến 4h: lấy từ Binance Spot — OK (599 nến)
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=600
 Nến 1h: lấy từ Binance Spot — OK (599 nến)
-Sóng T1: Ngày giảm, 4H giảm, 1H giảm
+Sóng T1: Ngày giảm, 4H giảm, 1H tăng
   T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 64603) · sóng lớn giảm (mốc gốc 87396)
   T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 61000) · sóng lớn giảm (mốc gốc 61000)
-  T1 1H: 599 nến · sóng nhỏ giảm (đổi khi vượt 59930) · sóng lớn giảm (mốc gốc 59930)
+  T1 1H: 599 nến · sóng nhỏ tăng (đổi khi vượt 57873) · sóng lớn tăng (mốc gốc 57873)
 Chạm cụm: đang theo dõi 13 lần chạm
-Đợt quét: nhịp len, đã quét 3 cụm
+Đợt quét: nhịp len, đã quét 4 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 49
-CVD 1 giờ: +1011 BTC (mua chủ động 54%)
-Funding: +0.0009%
+Kế hoạch chờ: đang theo dõi 52
+CVD 1 giờ: +55 BTC (mua chủ động 50%)
+Funding: +0.0018%
 
-Giá BTC: 60.266 (nguồn OKX Futures)
-OI 1 giờ (BTC): -0.64% (nguồn OKX)
-CVD 1 giờ: +1011 BTC, mua chủ động 54%
-Funding: +0.0009%
+Giá BTC: 60.298 (nguồn OKX Futures)
+OI 1 giờ (BTC): +0.59% (nguồn OKX)
+CVD 1 giờ: +55 BTC, mua chủ động 50%
+Funding: +0.0018%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -48,20 +48,19 @@ Cụm đang canh:
 • long 57.451: đang canh
 • long 57.197: đang canh
 • long 56.030: đang canh
-• short 60.495: đang canh
+• short 60.597: đang canh
 • short 60.749: đang canh
 • short 60.952: đang canh
-• short 61.104: đang canh
-• short 61.307: đang canh
+• short 61.205: đang canh
 • short 61.510: đang canh
 • short 61.764: đang canh
 
 Kế hoạch chờ:
 🔴 SHORT (TP 59.417):
-   • cụm gần 60.495 (31.0M), SL 60.810 → 3.4R
+   • cụm gần 60.597 (30.8M), SL 60.810 → 5.5R
    • cụm lớn 60.749 (33.0M), SL 61.013 → 5.0R
    • mép dải 60.749 (33.0M), SL 61.013 → 5.0R
-🟢 LONG (TP 60.404):
-   • cụm gần 59.328 (31.0M), SL 58.812 → 2.1R
-   • cụm lớn 58.110 (70.4M), SL 57.748 → 6.3R
-   • mép dải 59.328 (31.0M), SL 58.812 → 2.1R
+🟢 LONG (TP 60.506):
+   • cụm gần 59.328 (31.0M), SL 58.812 → 2.3R
+   • cụm lớn 58.110 (70.4M), SL 57.748 → 6.6R
+   • mép dải 59.328 (31.0M), SL 58.812 → 2.3R
