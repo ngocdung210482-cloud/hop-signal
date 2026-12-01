@@ -260,16 +260,16 @@ def vung_gan(cfg, phia, L):
     return None
 
 
-def ke_hoach(cfg, phia, cuc_tri, gia):
+def ke_hoach(cfg, phia, cuc_tri, gia, sl_dat=None):
     """Gợi ý cắt lỗ, mục tiêu, khối lượng (tài khoản cent: 1 lot, giá chạy 1 USD = 1 USC)."""
     rui_ro = cfg.get("so_du_usc", 0) * cfg.get("rui_ro_phan_tram", 2) / 100
     if phia == "long":
-        sl = cuc_tri * 0.999
+        sl = sl_dat if sl_dat else cuc_tri * 0.999
         dist = gia - sl
         tps = sorted(x for x in cfg.get("cum_short_tren_gia", []) if x > gia)
         tp = tps[0] if tps else None
     else:
-        sl = cuc_tri * 1.001
+        sl = sl_dat if sl_dat else cuc_tri * 1.001
         dist = sl - gia
         tps = sorted((x for x in cfg.get("cum_long_duoi_gia", []) if x < gia), reverse=True)
         tp = tps[0] if tps else None
@@ -285,7 +285,7 @@ def ke_hoach(cfg, phia, cuc_tri, gia):
         dong.append("Mục tiêu: chưa có cụm phía bên kia trong muc.json")
     if lot:
         dong.append(f"Khối lượng: ~{lot:.2f} lot (rủi ro {fmt(rui_ro)} USC)")
-    dong.append("👉 Bot đang canh nến 5m, có xác nhận sẽ báo ✅ VÀO LỆNH.")
+    dong.append("👉 Bot đang canh nến 5m: giá bứt khỏi cụm ≥ 1,15 ATR sẽ báo ✅ VÀO LỆNH.")
     return "\n".join(dong)
 
 
@@ -456,6 +456,18 @@ def dinh_day_nho(b5, i_cuc, phia):
     return max(b["h"] for b in truoc) if phia == "long" else min(b["l"] for b in truoc)
 
 
+HS_ATR = 1.15   # xác nhận kiểu Scott Pulcini: giá bứt ra khỏi vùng ≥ 1 ATR(14) khung 5m + 15%
+
+
+def atr5(b5, i, n=14):
+    """ATR(14) của nến 5m tính tới nến i (dùng các nến trước nó)."""
+    tr = []
+    for j in range(max(1, i - n), i):
+        b, pc = b5[j], b5[j - 1]["c"]
+        tr.append(max(b["h"] - b["l"], abs(b["h"] - pc), abs(b["l"] - pc)))
+    return sum(tr) / len(tr) if tr else None
+
+
 def xac_nhan_5m(cfg, c, b5, t_now, gui):
     """True = đã xong (báo vào lệnh / hủy / hết hạn), bỏ khỏi danh sách chờ."""
     phia = c["phia"]
@@ -482,21 +494,32 @@ def xac_nhan_5m(cfg, c, b5, t_now, gui):
             3, ["x"], c["muc"], b5[-1]["c"])
         return True
     moc = dinh_day_nho(b5, i_cuc, phia)
-    for b in b5[i_cuc + 1:]:
-        ok = b["c"] > moc if phia == "long" else b["c"] < moc
+    L = c["muc"]
+    for k in range(i_cuc + 1, len(b5)):
+        b = b5[k]
+        atr = atr5(b5, k)
+        if not atr:
+            continue
+        nguong = L + HS_ATR * atr if phia == "long" else L - HS_ATR * atr
+        ok = b["c"] >= nguong if phia == "long" else b["c"] <= nguong
         if not ok:
             continue
+        sl = cuc - HS_ATR * atr if phia == "long" else cuc + HS_ATR * atr
+        nen_ok = b["c"] > moc if phia == "long" else b["c"] < moc
         tre = int((t_now - (b["t"] + dt.timedelta(minutes=5))).total_seconds() // 60)
-        kh = ke_hoach(cfg, phia, cuc, b["c"])
-        tieu_de = (f"⚠️ {huong} có xác nhận 5m nhưng CHƯA ĐẠT 2R — bỏ" if "CHƯA ĐẠT 2R" in kh
-                   else f"✅ VÀO LỆNH {huong} BTC — có xác nhận 5m")
+        kh = ke_hoach(cfg, phia, cuc, b["c"], sl)
+        tieu_de = (f"⚠️ {huong} đạt 1,15 ATR nhưng CHƯA ĐẠT 2R — bỏ" if "CHƯA ĐẠT 2R" in kh
+                   else f"✅ VÀO LỆNH {huong} BTC — bứt 1,15 ATR (5m)")
         canh_bao_tre = f"\n⏱ Tin trễ {tre} phút — kiểm tra lại giá hiện tại trước khi vào." if tre >= 10 else ""
         gui("vao_lenh", tieu_de,
-            f"Nến 5m lúc {gio_vn(b['t'])} đóng {fmt(b['c'])} "
-            + ("vượt đỉnh" if phia == "long" else "thủng đáy") + f" nhỏ {fmt(moc)}.\n"
-            f"Kèo: quét cụm {fmt(c['muc'])}" + (f", sát {c['vung']}" if c.get("vung") else "") + ".\n"
+            f"Nến 5m lúc {gio_vn(b['t'])} đóng {fmt(b['c'])}, đã bứt {'lên' if phia == 'long' else 'xuống'} "
+            f"khỏi cụm {fmt(L)} ≥ 1,15 ATR (ATR 5m = {fmt(atr)}, ngưỡng {fmt(nguong)}).\n"
+            f"Nến đảo chiều kiểu cũ (vượt {'đỉnh' if phia == 'long' else 'đáy'} nhỏ {fmt(moc)}): "
+            f"{'có ✓' if nen_ok else 'chưa ✗'}.\n"
+            f"Kèo: quét cụm {fmt(L)}" + (f", sát {c['vung']}" if c.get("vung") else "") + ".\n"
+            f"Cắt lỗ theo Scott: râu quét {fmt(cuc)} {'−' if phia == 'long' else '+'} 1,15 ATR.\n"
             + kh.replace(
-                "👉 Bot đang canh nến 5m, có xác nhận sẽ báo ✅ VÀO LỆNH.",
+                "👉 Bot đang canh nến 5m: giá bứt khỏi cụm ≥ 1,15 ATR sẽ báo ✅ VÀO LỆNH.",
                 "👉 Ghi ra giấy: giá vào, cắt lỗ, khối lượng — rồi mới bấm lệnh.")
             + canh_bao_tre,
             5, ["white_check_mark"], c["muc"], b["c"])
