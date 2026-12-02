@@ -16,6 +16,7 @@ on:
       - "cham_cum.py"
       - "tl_okx.py"
       - "t1_song.py"
+      - "quyen_chon.py"
       - ".github/workflows/quet-thanh-ly.yml"
   workflow_dispatch:
   schedule:
@@ -51,7 +52,7 @@ jobs:
         run: |
           git config user.name "quet-bot"
           git config user.email "quet-bot@users.noreply.github.com"
-          ma_code() { cat quet_signal.py .github/workflows/quet-thanh-ly.yml | sha1sum; }
+          ma_code() { cat quet_signal.py quyen_chon.py .github/workflows/quet-thanh-ly.yml | sha1sum; }
           CODE0=$(ma_code)
           HET=$((SECONDS + 20400))
           LAN=0
@@ -66,7 +67,7 @@ jobs:
             else
               python quet_signal.py || true
             fi
-            for f in nhat_ky_tin_hieu.csv ket_qua_chay.txt nhat_ky_squeeze.csv tong_ket_squeeze.txt nhat_ky_bo_loc.csv nhat_ky_ke_hoach.csv nhat_ky_ke_hoach_v2.csv nhat_ky_dot_quet.csv nhat_ky_cham_cum.csv can_cap_nhat.json; do [ -f "$f" ] && git add "$f"; done
+            for f in nhat_ky_tin_hieu.csv ket_qua_chay.txt nhat_ky_squeeze.csv tong_ket_squeeze.txt nhat_ky_bo_loc.csv nhat_ky_ke_hoach.csv nhat_ky_ke_hoach_v2.csv nhat_ky_dot_quet.csv nhat_ky_cham_cum.csv nhat_ky_quyen_chon.csv can_cap_nhat.json; do [ -f "$f" ] && git add "$f"; done
             if ! git diff --cached --quiet; then
               git commit -q -m "nhật ký bot quét thanh lý"
               git pull -q --rebase origin "${{ github.ref_name }}" && git push -q || true

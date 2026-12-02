@@ -29,6 +29,7 @@ import dot_quet
 import cham_cum
 import tl_okx
 import t1_song
+import quyen_chon
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 MUC = os.path.join(DIR, "muc.json")
@@ -697,6 +698,14 @@ def main():
              f"Vùng bò/gấu 4H vẫn do bạn vẽ — nếu cần đổi vùng thì gửi biểu đồ 4H.", 3, ["arrows_counterclockwise"])
         state["da_bao_xa"] = True
         bat_co_cap_nhat(f"giá đi xa {lech:+.1f}%", gia)
+
+    # ── quyền chọn BTC (Deribit): tường Call/Put, Max Pain — 1 tin/ngày, chỉ tham khảo ──
+    try:
+        kq = quyen_chon.cap_nhat(state, requests, UA, gia, t_now,
+                                 lambda ti, m, pr, tg: ntfy(topic, ti, m, pr, tg), ep=test)
+        diag.append(f"Quyền chọn: {kq}")
+    except Exception as e:  # noqa
+        diag.append(f"Quyền chọn: lỗi — {str(e)[:120]}")
 
     # ── nhắc chụp heatmap mỗi ngày (sau 8h sáng VN) ──
     vn = t_now + VN
