@@ -1,12 +1,12 @@
-Chạy lúc 23:09 02/12 (giờ VN)
+Chạy lúc 00:09 03/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.50%
-Squeeze: đang theo dõi 0 sự kiện
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.61%
+Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +4 lệnh mới; hệ số quy ra toàn thị trường: 6.05
+Thanh lý thật OKX: +12 lệnh mới; hệ số quy ra toàn thị trường: 6.05
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -18,20 +18,20 @@ Nến 1h: lấy từ Binance Spot — OK (599 nến)
 Sóng T1: Ngày giảm, 4H tăng, 1H tăng
   T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 64603) · sóng lớn giảm (mốc gốc 87396)
   T1 4H: 599 nến · sóng nhỏ tăng (đổi khi vượt 59501) · sóng lớn tăng (mốc gốc 57873)
-  T1 1H: 599 nến · sóng nhỏ tăng (đổi khi vượt 59586) · sóng lớn tăng (mốc gốc 57873)
-Chạm cụm: đang theo dõi 4 lần chạm
-Đợt quét: nhịp xuong, đã quét 0 cụm
+  T1 1H: 599 nến · sóng nhỏ tăng (đổi khi vượt 59224) · sóng lớn tăng (mốc gốc 57873)
+Chạm cụm: đang theo dõi 5 lần chạm
+Đợt quét: nhịp len, đã quét 1 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 67
+Kế hoạch chờ: đang theo dõi 71
 Quyền chọn: đã gửi (2 kỳ)
-CVD 1 giờ: -457 BTC (mua chủ động 46%)
-Funding: +0.0064%
+CVD 1 giờ: +754 BTC (mua chủ động 57%)
+Funding: +0.0061%
 
-Giá BTC: 59.672 (nguồn OKX Futures)
-OI 1 giờ (BTC): -0.50% (nguồn OKX)
-CVD 1 giờ: -457 BTC, mua chủ động 46%
-Funding: +0.0064%
+Giá BTC: 59.730 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.61% (nguồn OKX)
+CVD 1 giờ: +754 BTC, mua chủ động 57%
+Funding: +0.0061%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -39,28 +39,29 @@ Vùng:
 • Vùng bò 4H (đóng cửa 59.065) 58.727–59.065
 • Vùng bò 4H (đóng cửa 58.309) 58.189–58.309
 Cụm đang canh:
-• long 59.087: đang canh
-• long 58.656: đang canh
-• long 58.417: đang canh
-• long 58.178: đang canh
-• long 57.747: đang canh
-• long 57.460: đang canh
-• long 57.077: đang canh
-• short 60.044: đang canh
-• short 60.236: đang canh
-• short 60.475: đang canh
-• short 60.618: đang canh
-• short 60.810: đang canh
-• short 61.049: đang canh
-• short 61.480: đang canh
-• short 62.054: đang canh
+• long 59.113: đang canh
+• long 58.877: đang canh
+• long 58.735: đang canh
+• long 58.499: đang canh
+• long 58.263: đang canh
+• long 57.744: đang canh
+• long 57.461: đang canh
+• long 57.084: đang canh
+• short 60.245: đang canh
+• short 60.434: đang canh
+• short 60.622: đang canh
+• short 60.811: đang canh
+• short 61.047: đang canh
+• short 61.236: đang canh
+• short 61.472: đang canh
+• short 62.085: đang canh
 
 Kế hoạch chờ:
-🔴 SHORT (TP 59.176):
-   • cụm gần 60.044 (35.3M), SL 60.296 → 3.4R
-   • cụm lớn 61.480 (57.2M), SL 62.116 → 3.6R
-   • mép dải 61.049 (45.5M), SL 61.541 → 3.8R
-🟢 LONG (TP 59.954):
-   • cụm gần 59.087 (44.3M), SL 58.597 → 1.8R
-   • cụm lớn 59.087 (44.3M), SL 58.597 → 1.8R
-   • mép dải 59.087 (44.3M), SL 58.597 → 1.8R
+🔴 SHORT (TP 59.202):
+   • cụm gần 60.245 (32.0M), SL 60.494 → 4.2R
+   • cụm lớn 61.472 (57.2M), SL 62.147 → 3.4R
+   • mép dải 61.047 (45.5M), SL 61.297 → 7.4R
+🟢 LONG (TP 60.155):
+   • cụm gần 59.113 (52.7M), SL 58.818 → 3.5R
+   • cụm lớn 59.113 (52.7M), SL 58.818 → 3.5R
+   • mép dải 58.735 (29.8M), SL 58.441 → 4.8R
