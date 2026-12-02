@@ -1,8 +1,8 @@
-Chạy lúc 07:09 02/12 (giờ VN)
+Chạy lúc 08:00 02/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.04%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.12%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
@@ -23,16 +23,15 @@ Chạm cụm: đang theo dõi 6 lần chạm
 Đợt quét: nhịp xuong, đã quét 1 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-CVD 1 giờ: +12 BTC (mua chủ động 50%)
-Funding: +0.0086%
-Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
-Nến 5m: lấy từ OKX Futures — OK (99 nến)
 Kế hoạch chờ: đang theo dõi 60
+Quyền chọn: đã gửi (2 kỳ)
+CVD 1 giờ: +323 BTC (mua chủ động 56%)
+Funding: +0.0083%
 
-Giá BTC: 59.673 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.04% (nguồn OKX)
-CVD 1 giờ: +12 BTC, mua chủ động 50%
-Funding: +0.0086%
+Giá BTC: 59.834 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.12% (nguồn OKX)
+CVD 1 giờ: +323 BTC, mua chủ động 56%
+Funding: +0.0083%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -56,13 +55,3 @@ Cụm đang canh:
 • short 62.049: đang canh
 • short 62.295: đang canh
 • short 63.083: đang canh
-
-Kế hoạch chờ:
-🔴 SHORT (TP 59.528):
-   • cụm gần 61.064 (21.1M), SL 61.371 → 5.0R
-   • cụm lớn 61.704 (59.3M), SL 61.914 → 10.4R
-   • mép dải 61.852 (41.0M), SL 62.111 → 9.0R
-🟢 LONG (TP 60.972):
-   • cụm gần 59.439 (38.6M), SL 59.232 → 7.4R
-   • cụm lớn 59.291 (49.0M), SL 58.838 → 3.7R
-   • mép dải 59.291 (49.0M), SL 58.838 → 3.7R
