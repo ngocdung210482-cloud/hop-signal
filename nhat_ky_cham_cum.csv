@@ -79,3 +79,7 @@ cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,ma
 16:00 03/12,Âu,long,55655,121.5,giảm,ngược,3.4,8.71,0.55,1.0,,,,,16.91,77.6,True,False,False,121.5,1,0,giảm/giảm/giảm,1.1
 16:15 03/12,Âu,long,55501,32.1,giảm,ngược,4.8,8.45,0.0,,,,,,24.98,114.7,False,False,False,0.0,0,0,giảm/giảm/giảm,1.5
 16:15 03/12,Âu,long,55272,69.1,giảm,ngược,4.8,8.07,0.22,,,,,,24.98,114.7,True,False,False,0.0,1,0,giảm/giảm/giảm,1.5
+16:30 03/12,Âu,long,54987,27.1,giảm,ngược,12.3,7.6,0.08,,,,,,23.7,108.8,True,False,False,225.3,1,0,giảm/giảm/giảm,4.3
+16:30 03/12,Âu,long,54701,41.2,giảm,ngược,12.3,7.11,0.6,7.11,,,,,23.7,108.8,True,False,False,225.3,1,0,giảm/giảm/giảm,4.3
+16:30 03/12,Âu,long,54244,25.4,giảm,ngược,12.3,6.33,1.45,6.33,6.33,,,,23.7,108.8,True,False,False,225.3,1,0,giảm/giảm/giảm,4.3
+16:30 03/12,Âu,long,53959,30.4,giảm,ngược,12.3,5.84,1.98,3.56,5.84,5.84,,,23.7,108.8,True,False,False,225.3,1,0,giảm/giảm/giảm,4.3
