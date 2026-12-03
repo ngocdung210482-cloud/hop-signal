@@ -1,8 +1,8 @@
-Tổng kết squeeze — cập nhật 03:16 04/12 (giờ VN)
+Tổng kết squeeze — cập nhật 06:31 04/12 (giờ VN)
 
-Squeeze LÊN (short bị ép): 14 lần
-  Trong 4 giờ: quay đầu 10 (71%), đi tiếp 4 (29%), chưa rõ/đi ngang 0
-  Trong 12 giờ: quay đầu 10 (71%), đi tiếp 4 (29%), chưa rõ/đi ngang 0
+Squeeze LÊN (short bị ép): 15 lần
+  Trong 4 giờ: quay đầu 11 (73%), đi tiếp 4 (27%), chưa rõ/đi ngang 0
+  Trong 12 giờ: quay đầu 11 (73%), đi tiếp 4 (27%), chưa rõ/đi ngang 0
 
 Squeeze XUỐNG (long bị ép): 10 lần
   Trong 4 giờ: quay đầu 8 (80%), đi tiếp 0 (0%), chưa rõ/đi ngang 2
