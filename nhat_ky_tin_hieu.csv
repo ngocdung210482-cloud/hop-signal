@@ -328,3 +328,7 @@ gio_vn,loai,muc,gia,oi_1h_pct,chi_tiet
 12:34 03/12,dang_xuyen,57818.0,57510,0.26,"⬇️ Giá đang xuyên cụm long 57.818 (17.9M)"
 12:34 03/12,dang_xuyen,57623.0,57510,0.26,"⬇️ Giá đang xuyên cụm long 57.623 (22.0M)"
 12:34 03/12,quet_cum,57477.0,57510,0.26,"🧹 Quét cụm long 57.477 rồi rút râu (LONG?)"
+12:49 03/12,vung_thung,Vùng bò 4H (đóng cửa 59.065),57431,0.81,"❌ Vùng bò 4H (đóng cửa 59.065) bị thủng"
+12:49 03/12,vung_thung,Vùng bò 4H (đóng cửa 58.309),57431,0.81,"❌ Vùng bò 4H (đóng cửa 58.309) bị thủng"
+12:49 03/12,quet_cum,57312.0,57431,0.81,"🧹 Quét cụm long 57.312 rồi rút râu (LONG?)"
+12:49 03/12,ke_hoach,,57431,0.81,"🎯 Giá chạm điểm vào LONG 57.312 (cụm gần)"
