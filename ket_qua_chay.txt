@@ -1,12 +1,12 @@
-Chạy lúc 05:24 03/12 (giờ VN)
+Chạy lúc 08:04 03/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.47%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -0.09%
 Squeeze: đang theo dõi 0 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +0 lệnh mới; hệ số quy ra toàn thị trường: 6.05
+Thanh lý thật OKX: +12 lệnh mới; hệ số quy ra toàn thị trường: 6.05
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -15,23 +15,23 @@ Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.bin
 Nến 4h: lấy từ Binance Spot — OK (599 nến)
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=600
 Nến 1h: lấy từ Binance Spot — OK (599 nến)
-Sóng T1: Ngày giảm, 4H tăng, 1H giảm
+Sóng T1: Ngày giảm, 4H giảm, 1H giảm
   T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 64603) · sóng lớn giảm (mốc gốc 87396)
-  T1 4H: 599 nến · sóng nhỏ tăng (đổi khi vượt 59501) · sóng lớn tăng (mốc gốc 57873)
+  T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 60751) · sóng lớn tăng (mốc gốc 57873)
   T1 1H: 599 nến · sóng nhỏ giảm (đổi khi vượt 59855) · sóng lớn tăng (mốc gốc 57873)
 Chạm cụm: đang theo dõi 6 lần chạm
-Đợt quét: nhịp xuong, đã quét 1 cụm
+Đợt quét: nhịp xuong, đã quét 2 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 59
+Kế hoạch chờ: đang theo dõi 49
 Quyền chọn: đã gửi (2 kỳ)
-CVD 1 giờ: -1088 BTC (mua chủ động 41%)
-Funding: +0.0050%
+CVD 1 giờ: +436 BTC (mua chủ động 58%)
+Funding: +0.0023%
 
-Giá BTC: 59.383 (nguồn OKX Futures)
-OI 1 giờ (BTC): -0.47% (nguồn OKX)
-CVD 1 giờ: -1088 BTC, mua chủ động 41%
-Funding: +0.0050%
+Giá BTC: 59.236 (nguồn OKX Futures)
+OI 1 giờ (BTC): -0.09% (nguồn OKX)
+CVD 1 giờ: +436 BTC, mua chủ động 58%
+Funding: +0.0023%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -39,28 +39,29 @@ Vùng:
 • Vùng bò 4H (đóng cửa 59.065) 58.727–59.065
 • Vùng bò 4H (đóng cửa 58.309) 58.189–58.309
 Cụm đang canh:
-• long 58.799: đang canh
-• long 58.517: đang canh
-• long 58.281: đang canh
-• long 57.999: đang canh
-• long 57.481: đang canh
-• long 57.293: đang canh
-• long 57.105: đang canh
-• short 59.741: đang canh
-• short 60.023: đang canh
-• short 60.258: đang canh
-• short 60.447: đang canh
-• short 60.635: đang canh
-• short 60.917: đang canh
-• short 61.388: đang canh
-• short 62.282: đang canh
+• long 58.653: đang canh
+• long 58.415: đang canh
+• long 58.271: đang canh
+• long 57.985: đang canh
+• long 57.842: đang canh
+• long 57.460: đang canh
+• long 57.269: đang canh
+• long 57.078: đang canh
+• short 59.608: đang canh
+• short 59.752: đang canh
+• short 59.990: đang canh
+• short 60.277: đang canh
+• short 60.468: đang canh
+• short 60.611: đang canh
+• short 60.802: đang canh
+• short 61.089: đang canh
 
 Kế hoạch chờ:
-🔴 SHORT (TP 58.887):
-   • cụm gần 59.741 (31.6M), SL 60.083 → 2.5R
-   • cụm lớn 60.447 (58.2M), SL 60.696 → 6.3R
-   • mép dải 60.917 (33.4M), SL 61.449 → 3.8R
-🟢 LONG (TP 59.651):
-   • cụm gần 58.799 (58.0M), SL 58.458 → 2.5R
-   • cụm lớn 58.799 (58.0M), SL 58.458 → 2.5R
-   • mép dải 58.799 (58.0M), SL 58.458 → 2.5R
+🔴 SHORT (TP 58.741):
+   • cụm gần 59.608 (24.5M), SL 59.812 → 4.3R
+   • cụm lớn 60.468 (60.5M), SL 60.672 → 8.5R
+   • mép dải 61.089 (31.8M), SL 61.456 → 6.4R
+🟢 LONG (TP 59.519):
+   • cụm gần 58.653 (48.8M), SL 58.357 → 2.9R
+   • cụm lớn 58.653 (48.8M), SL 58.357 → 2.9R
+   • mép dải 58.271 (25.3M), SL 57.927 → 3.6R
