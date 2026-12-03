@@ -344,3 +344,6 @@ gio_vn,loai,muc,gia,oi_1h_pct,chi_tiet
 13:34 03/12,quet_cum,56525.0,57336,0.60,"🧹 Quét cụm long 56.525 rồi rút râu (LONG?)"
 13:34 03/12,quet_cum,57414.0,57336,0.60,"🧹 Quét cụm short 57.414 rồi rút râu (SHORT?)"
 13:44 03/12,ke_hoach,,57336,0.60,"🎯 Giá chạm điểm vào SHORT 57.541 (cụm gần)"
+13:49 03/12,vung_thung,Vùng bò 4H (đóng cửa 59.065),57146,0.10,"❌ Vùng bò 4H (đóng cửa 59.065) bị thủng"
+13:49 03/12,vung_thung,Vùng bò 4H (đóng cửa 58.309),57146,0.10,"❌ Vùng bò 4H (đóng cửa 58.309) bị thủng"
+13:49 03/12,quet_cum,57541.0,57146,0.10,"🧹 Quét cụm short 57.541 rồi rút râu (SHORT?)"
