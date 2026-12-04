@@ -1,5 +1,5 @@
 {
-  "ghi_chu": "Cụm lấy từ CoinGlass Model 1, Coin, 24 giờ (20:47 ngày 04/12, bot tự cập nhật). Short chiếm 49%.",
+  "ghi_chu": "Cụm lấy từ CoinGlass Model 1, Coin, 24 giờ (21:47 ngày 04/12, bot tự cập nhật). Short chiếm 50%.",
   "ngay_cap_nhat": "2026-12-04",
   "so_du_usc": 2000,
   "rui_ro_phan_tram": 2,
@@ -43,14 +43,14 @@
     48370
   ],
   "cum_short_tren_gia": [
-    52825,
+    52165,
+    52495,
+    52660,
     53100,
     53265,
     53595,
     53760,
-    54310,
-    54860,
-    55410
+    54310
   ],
   "cum_long_duoi_trieu": [
     60.5,
@@ -63,14 +63,14 @@
     20.1
   ],
   "cum_short_tren_trieu": [
-    20.8,
+    47.2,
+    27.5,
+    23.6,
     60.7,
     86.7,
     33.0,
     79.4,
-    43.2,
-    20.0,
-    28.1
+    43.2
   ],
   "oi_tong_btc": 784910
 }
