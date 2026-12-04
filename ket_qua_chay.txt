@@ -1,12 +1,12 @@
-Chạy lúc 06:36 04/12 (giờ VN)
+Chạy lúc 10:24 04/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.75%
-Squeeze: đang theo dõi 0 sự kiện
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.23%
+Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +16 lệnh mới; hệ số quy ra toàn thị trường: 4.59
+Thanh lý thật OKX: +5 lệnh mới; hệ số quy ra toàn thị trường: 4.59
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -16,22 +16,22 @@ Nến 4h: lấy từ Binance Spot — OK (599 nến)
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=600
 Nến 1h: lấy từ Binance Spot — OK (599 nến)
 Sóng T1: Ngày giảm, 4H giảm, 1H giảm
-  T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 64603) · sóng lớn giảm (mốc gốc 87396)
+  T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 62249) · sóng lớn giảm (mốc gốc 62249)
   T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 60751) · sóng lớn giảm (mốc gốc 61500)
   T1 1H: 599 nến · sóng nhỏ giảm (đổi khi vượt 55060) · sóng lớn giảm (mốc gốc 61500)
-Chạm cụm: đang theo dõi 20 lần chạm
+Chạm cụm: đang theo dõi 11 lần chạm
 Đợt quét: nhịp len, đã quét 0 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 74
+Kế hoạch chờ: đang theo dõi 75
 Quyền chọn: đã gửi (2 kỳ)
-CVD 1 giờ: -1269 BTC (mua chủ động 45%)
-Funding: +0.0067%
+CVD 1 giờ: +234 BTC (mua chủ động 51%)
+Funding: +0.0088%
 
-Giá BTC: 52.794 (nguồn OKX Futures)
-OI 1 giờ (BTC): +0.75% (nguồn OKX)
-CVD 1 giờ: -1269 BTC, mua chủ động 45%
-Funding: +0.0067%
+Giá BTC: 52.358 (nguồn OKX Futures)
+OI 1 giờ (BTC): +0.23% (nguồn OKX)
+CVD 1 giờ: +234 BTC, mua chủ động 51%
+Funding: +0.0088%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -39,28 +39,29 @@ Vùng:
 • Vùng bò 4H (đóng cửa 59.065) 58.727–59.065
 • Vùng bò 4H (đóng cửa 58.309) 58.189–58.309
 Cụm đang canh:
-• long 52.254: đang canh
-• long 51.674: đang canh
-• long 51.166: đang canh
-• long 50.876: đang canh
-• long 50.659: đang canh
-• long 50.224: đang canh
-• long 49.716: đang canh
-• short 55.227: đang canh
-• short 55.880: đang canh
-• short 56.460: đang canh
-• short 56.895: đang canh
-• short 57.548: đang canh
-• short 58.056: đang canh
-• short 58.636: đang canh
-• short 59.216: đang canh
+• long 51.688: đang canh
+• long 51.114: đang canh
+• long 50.827: đang canh
+• long 50.612: đang canh
+• long 50.182: đang canh
+• long 49.895: đang canh
+• long 49.608: đang canh
+• long 49.321: đang canh
+• short 53.265: đang canh
+• short 53.767: đang canh
+• short 55.919: đang canh
+• short 56.421: đang canh
+• short 56.779: đang canh
+• short 57.568: đang canh
+• short 57.855: đang canh
+• short 58.070: đang canh
 
 Kế hoạch chờ:
-🔴 SHORT (TP 52.332):
-   • cụm gần 55.227 (78.0M), SL 55.936 → 4.1R
-   • cụm lớn 55.880 (172.8M), SL 56.516 → 5.6R
-   • mép dải 55.227 (78.0M), SL 55.936 → 4.1R
-🟢 LONG (TP 55.144):
-   • cụm gần 52.254 (42.0M), SL 51.622 → 4.6R
-   • cụm lớn 50.659 (86.4M), SL 50.174 → 9.2R
-   • mép dải 52.254 (42.0M), SL 51.622 → 4.6R
+🔴 SHORT (TP 51.766):
+   • cụm gần 53.265 (83.0M), SL 53.821 → 2.7R
+   • cụm lớn 58.070 (125.8M), SL 58.418 → 18.1R
+   • mép dải 53.265 (83.0M), SL 53.821 → 2.7R
+🟢 LONG (TP 53.185):
+   • cụm gần 51.688 (54.1M), SL 51.063 → 2.4R
+   • cụm lớn 50.612 (79.8M), SL 50.132 → 5.4R
+   • mép dải 51.688 (54.1M), SL 51.063 → 2.4R
