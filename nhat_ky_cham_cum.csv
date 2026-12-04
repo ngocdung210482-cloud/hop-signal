@@ -99,3 +99,6 @@ cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,ma
 01:00 04/12,Mỹ,long,52039,57.1,giảm,ngược,1.7,1.74,4.83,1.13,1.74,1.74,1.74,1.74,9.27,38.3,True,False,False,57.1,1,0,giảm/giảm/giảm,1.5
 01:15 04/12,Mỹ,long,51598,35.7,giảm,ngược,2.2,0.9,5.73,0.29,0.29,0.9,0.9,0.9,9.41,38.9,True,False,False,0.0,1,0,giảm/giảm/giảm,2.0
 02:15 04/12,Mỹ,long,51304,101.9,giảm,ngược,1.0,0.65,6.34,0.24,0.24,0.33,0.33,0.33,4.29,16.8,True,False,False,0.0,1,0,giảm/giảm/giảm,1.1
+03:00 04/12,Ngoài giờ (3h–7h),long,51157,78.8,giảm,ngược,2.8,2.0,6.64,0.04,0.04,0.04,0.04,0.04,3.42,13.4,True,False,False,78.8,1,0,giảm/giảm/giảm,3.4
+03:00 04/12,Ngoài giờ (3h–7h),short,52334,101.9,giảm,thuận,2.8,4.24,4.2,2.19,2.19,4.24,4.24,4.24,4.36,17.1,True,False,False,0.0,3,2,giảm/giảm/giảm,3.4
+03:00 04/12,Ngoài giờ (3h–7h),short,52775,146.0,giảm,thuận,2.8,3.37,5.0,1.34,1.34,1.34,3.37,3.37,4.36,17.1,True,False,False,0.0,3,2,giảm/giảm/giảm,3.4
