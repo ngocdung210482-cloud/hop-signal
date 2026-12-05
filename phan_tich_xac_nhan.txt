@@ -1,0 +1,33 @@
+Số lần chạm cụm: 122 (từ 12:45 28/11 đến 19:15 04/12)
+
+== TẤT CẢ (122 lần chạm) ==
+a) Nến đảo chiều 5m — kích hoạt 118/122 lần · vào cách cụm 0.28% · SL 0.58% | 1R: n=118 thắng 28% EV -0.44R chuỗi thua 15 | 2R: n=118 thắng 19% EV -0.44R chuỗi thua 18
+b) Bứt 1,0 ATR — kích hoạt 85/122 lần · vào cách cụm 0.51% · SL 0.87% | 1R: n=84 thắng 43% EV -0.14R chuỗi thua 6 | 2R: n=77 thắng 26% EV -0.22R chuỗi thua 8
+b) Bứt 1,15 ATR — kích hoạt 82/122 lần · vào cách cụm 0.58% · SL 0.94% | 1R: n=79 thắng 42% EV -0.16R chuỗi thua 6 | 2R: n=72 thắng 24% EV -0.29R chuỗi thua 8
+b) Bứt 1,5 ATR — kích hoạt 75/122 lần · vào cách cụm 0.62% · SL 1.22% | 1R: n=72 thắng 39% EV -0.22R chuỗi thua 6 | 2R: n=60 thắng 17% EV -0.50R chuỗi thua 13
+c) BARC — kích hoạt 19/122 lần · vào cách cụm 0.50% · SL 0.97% | 1R: n=17 thắng 59% EV +0.18R chuỗi thua 2 | 2R: n=15 thắng 33% EV -0.00R chuỗi thua 5
+d) Hộp 1 phút — kích hoạt 7/122 lần · vào cách cụm 0.24% · SL 0.23% | 1R: n=7 thắng 57% EV +0.14R chuỗi thua 3 | 2R: n=7 thắng 29% EV -0.14R chuỗi thua 4
+
+== Bỏ ngày sập 3/12 (83 lần chạm) ==
+a) Nến đảo chiều 5m — kích hoạt 80/83 lần · vào cách cụm 0.22% · SL 0.61% | 1R: n=80 thắng 30% EV -0.40R chuỗi thua 15 | 2R: n=80 thắng 18% EV -0.47R chuỗi thua 18
+b) Bứt 1,0 ATR — kích hoạt 65/83 lần · vào cách cụm 0.38% · SL 0.85% | 1R: n=64 thắng 38% EV -0.25R chuỗi thua 6 | 2R: n=63 thắng 25% EV -0.24R chuỗi thua 8
+b) Bứt 1,15 ATR — kích hoạt 62/83 lần · vào cách cụm 0.43% · SL 0.88% | 1R: n=60 thắng 37% EV -0.27R chuỗi thua 5 | 2R: n=58 thắng 22% EV -0.33R chuỗi thua 8
+b) Bứt 1,5 ATR — kích hoạt 57/83 lần · vào cách cụm 0.52% · SL 1.05% | 1R: n=55 thắng 35% EV -0.31R chuỗi thua 6 | 2R: n=48 thắng 15% EV -0.56R chuỗi thua 13
+c) BARC — kích hoạt 16/83 lần · vào cách cụm 0.45% · SL 0.91% | 1R: n=15 thắng 60% EV +0.20R chuỗi thua 2 | 2R: n=14 thắng 36% EV +0.07R chuỗi thua 4
+d) Hộp 1 phút — kích hoạt 6/83 lần · vào cách cụm 0.24% · SL 0.24% | 1R: n=6 thắng 50% EV +0.00R chuỗi thua 3 | 2R: n=6 thắng 33% EV -0.00R chuỗi thua 4
+
+== Phiên Mỹ (40 lần chạm) ==
+a) Nến đảo chiều 5m — kích hoạt 37/40 lần · vào cách cụm 0.30% · SL 0.72% | 1R: n=37 thắng 49% EV -0.03R chuỗi thua 7 | 2R: n=37 thắng 30% EV -0.11R chuỗi thua 7
+b) Bứt 1,0 ATR — kích hoạt 32/40 lần · vào cách cụm 0.63% · SL 1.19% | 1R: n=32 thắng 59% EV +0.19R chuỗi thua 4 | 2R: n=25 thắng 24% EV -0.28R chuỗi thua 12
+b) Bứt 1,15 ATR — kích hoạt 30/40 lần · vào cách cụm 0.72% · SL 1.24% | 1R: n=29 thắng 62% EV +0.24R chuỗi thua 4 | 2R: n=22 thắng 27% EV -0.18R chuỗi thua 10
+b) Bứt 1,5 ATR — kích hoạt 27/40 lần · vào cách cụm 0.64% · SL 1.35% | 1R: n=25 thắng 44% EV -0.12R chuỗi thua 5 | 2R: n=18 thắng 11% EV -0.67R chuỗi thua 9
+c) BARC — kích hoạt 4/40 lần · vào cách cụm 0.46% · SL 1.12% | 1R: n=4 thắng 75% EV +0.50R chuỗi thua 1 | 2R: n=2 thắng 50% EV +0.50R chuỗi thua 1
+d) Hộp 1 phút — kích hoạt 2/40 lần · vào cách cụm 0.63% · SL 0.30% | 1R: n=2 thắng 50% EV +0.00R chuỗi thua 1 | 2R: n=2 thắng 50% EV +0.50R chuỗi thua 1
+
+== Khối lượng bình thường (<2×) (35 lần chạm) ==
+a) Nến đảo chiều 5m — kích hoạt 32/35 lần · vào cách cụm 0.28% · SL 0.54% | 1R: n=32 thắng 28% EV -0.44R chuỗi thua 8 | 2R: n=32 thắng 25% EV -0.25R chuỗi thua 8
+b) Bứt 1,0 ATR — kích hoạt 23/35 lần · vào cách cụm 0.57% · SL 1.09% | 1R: n=23 thắng 65% EV +0.30R chuỗi thua 4 | 2R: n=21 thắng 38% EV +0.14R chuỗi thua 4
+b) Bứt 1,15 ATR — kích hoạt 22/35 lần · vào cách cụm 0.61% · SL 1.14% | 1R: n=22 thắng 64% EV +0.27R chuỗi thua 3 | 2R: n=20 thắng 30% EV -0.10R chuỗi thua 5
+b) Bứt 1,5 ATR — kích hoạt 20/35 lần · vào cách cụm 0.63% · SL 1.36% | 1R: n=20 thắng 50% EV +0.00R chuỗi thua 3 | 2R: n=17 thắng 24% EV -0.29R chuỗi thua 6
+c) BARC — kích hoạt 6/35 lần · vào cách cụm 0.46% · SL 1.14% | 1R: n=5 thắng 80% EV +0.60R chuỗi thua 1 | 2R: n=4 thắng 50% EV +0.50R chuỗi thua 1
+d) Hộp 1 phút — kích hoạt 1/35 lần · vào cách cụm 0.17% · SL 0.23% | 1R: n=1 thắng 100% EV +1.00R chuỗi thua 0 | 2R: n=1 thắng 100% EV +2.00R chuỗi thua 0
