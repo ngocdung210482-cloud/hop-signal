@@ -1,5 +1,5 @@
 """
-Phân tích 1 lần: "tảng băng" (hấp thụ) + bứt 1,15 ATR (Scott Pulcini) trên dữ liệu khớp lệnh OKX.
+Phân tích 1 lần: "tảng băng" (hấp thụ) + bứt 1,15 ATR (Scott Pulcini) trên dữ liệu khớp lệnh Binance Futures (BTCUSDT), dự phòng OKX.
 
 Hấp thụ phía LONG tại mức P (dải $30): trong 15 phút, lượng BÁN chủ động khớp trong dải
 [P, P+30] lớn bất thường (≥ K × trung vị tổng lượng bán chủ động mỗi 15 phút của 24h trước),
@@ -46,6 +46,7 @@ def p(*a):
 def tai_ngay(d):
     ds, dd = d.strftime("%Y%m%d"), d.strftime("%Y-%m-%d")
     urls = [
+        f"https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-{dd}.zip",
         f"https://static.okx.com/cdn/okex/traderecords/trades/daily/{ds}/{INST}-trades-{dd}.zip",
         f"https://www.okx.com/cdn/okex/traderecords/trades/daily/{ds}/{INST}-trades-{dd}.zip",
     ]
@@ -65,6 +66,13 @@ def gop_ngay(raw):
     ten = z.namelist()[0]
     with z.open(ten) as f:
         df = pd.read_csv(f, encoding_errors="ignore")
+    if "is_buyer_maker" not in df.columns and len(df.columns) == 7 and not str(df.columns[0]).isalpha():
+        df.columns = ["agg_trade_id", "price", "quantity", "first_trade_id", "last_trade_id",
+                      "transact_time", "is_buyer_maker"]  # file Binance không có tiêu đề
+    if "is_buyer_maker" in df.columns:  # Binance: người mua là maker → lệnh BÁN chủ động
+        bm = df.is_buyer_maker.astype(str).str.lower().isin(["true", "1"])
+        df = pd.DataFrame({"side": np.where(bm, "sell", "buy"), "price": df.price,
+                           "size": df.quantity / CT, "created_time": df.transact_time})
     cols = {c.lower().strip(): c for c in df.columns}
     def col(*keys):
         for k in keys:
