@@ -1,18 +1,26 @@
 
 ===== SOLUSDT — vùng theo luật bò/gấu thắng =====
- [không lọc     · vào ngay ] n=3401 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.06
- [không lọc     · limit 50%] n=3139 thắng  49% EV1R -0.02 chuỗi thua  9 | EV2R -0.05
- [T1 cùng hướng · vào ngay ] n= 505 thắng  48% EV1R -0.03 chuỗi thua  9 | EV2R -0.02
- [T1 cùng hướng · limit 50%] n= 470 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.01
- [vùng MẠNH     · vào ngay ] n=2608 thắng  54% EV1R +0.08 chuỗi thua  8 | EV2R +0.11
- [vùng MẠNH     · limit 50%] n=2354 thắng  52% EV1R +0.05 chuỗi thua 11 | EV2R +0.07
- [MẠNH + T1     · vào ngay ] n= 379 thắng  52% EV1R +0.04 chuỗi thua  6 | EV2R +0.13
- [MẠNH + T1     · limit 50%] n= 353 thắng  50% EV1R +0.01 chuỗi thua  8 | EV2R +0.13
-  từng năm (T1 · limit 50%):
-     2020: n=  10 thắng  50% EV1R +0.00 chuỗi thua  2 | EV2R +0.50
-     2021: n=  83 thắng  51% EV1R +0.01 chuỗi thua  6 | EV2R -0.08
-     2022: n=  87 thắng  51% EV1R +0.01 chuỗi thua  9 | EV2R +0.08
-     2023: n=  73 thắng  44% EV1R -0.12 chuỗi thua  7 | EV2R -0.17
-     2024: n=  78 thắng  50% EV1R +0.00 chuỗi thua  4 | EV2R -0.08
-     2025: n=  83 thắng  45% EV1R -0.11 chuỗi thua 10 | EV2R +0.04
-     2026: n=  56 thắng  52% EV1R +0.04 chuỗi thua  4 | EV2R +0.13
+ [bò/gấu thắng       · vào ngay ] n=3401 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.06
+ [bò/gấu thắng       · limit 50%] n=3139 thắng  49% EV1R -0.02 chuỗi thua  9 | EV2R -0.05
+ [bò/gấu thắng + T1  · vào ngay ] n= 505 thắng  48% EV1R -0.03 chuỗi thua  9 | EV2R -0.02
+ [bò/gấu thắng + T1  · limit 50%] n= 470 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.01
+ [MẠNH               · vào ngay ] n=2291 thắng  48% EV1R -0.05 chuỗi thua 11 | EV2R -0.13
+ [MẠNH               · limit 50%] n=2113 thắng  47% EV1R -0.06 chuỗi thua  9 | EV2R -0.12
+ [MẠNH + T1          · vào ngay ] n= 337 thắng  44% EV1R -0.13 chuỗi thua  8 | EV2R -0.14
+ [MẠNH + T1          · limit 50%] n= 324 thắng  43% EV1R -0.14 chuỗi thua  9 | EV2R -0.17
+ [chạy 2/3           · vào ngay ] n=1661 thắng  50% EV1R -0.00 chuỗi thua  7 | EV2R -0.10
+ [chạy 2/3           · limit 50%] n=1525 thắng  50% EV1R -0.01 chuỗi thua  7 | EV2R -0.03
+ [chạy 2/3 + T1      · vào ngay ] n= 211 thắng  46% EV1R -0.08 chuỗi thua  7 | EV2R -0.17
+ [chạy 2/3 + T1      · limit 50%] n= 206 thắng  48% EV1R -0.05 chuỗi thua  6 | EV2R -0.03
+ [MẠNH + 2/3         · vào ngay ] n=1325 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.11
+ [MẠNH + 2/3         · limit 50%] n=1217 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.07
+ [MẠNH + 2/3 + T1    · vào ngay ] n= 167 thắng  43% EV1R -0.14 chuỗi thua  7 | EV2R -0.27
+ [MẠNH + 2/3 + T1    · limit 50%] n= 160 thắng  42% EV1R -0.15 chuỗi thua  7 | EV2R -0.16
+  từng năm (MẠNH · vào ngay):
+     2020: n= 143 thắng  49% EV1R -0.02 chuỗi thua  5 | EV2R -0.20
+     2021: n= 385 thắng  44% EV1R -0.12 chuỗi thua  7 | EV2R -0.13
+     2022: n= 386 thắng  54% EV1R +0.07 chuỗi thua  6 | EV2R +0.06
+     2023: n= 343 thắng  41% EV1R -0.17 chuỗi thua  6 | EV2R -0.34
+     2024: n= 378 thắng  49% EV1R -0.02 chuỗi thua 11 | EV2R -0.14
+     2025: n= 383 thắng  51% EV1R +0.02 chuỗi thua  9 | EV2R -0.01
+     2026: n= 273 thắng  44% EV1R -0.12 chuỗi thua  7 | EV2R -0.22
