@@ -66,9 +66,17 @@ def gop_ngay(raw):
     ten = z.namelist()[0]
     with z.open(ten) as f:
         df = pd.read_csv(f, encoding_errors="ignore")
-    if "is_buyer_maker" not in df.columns and len(df.columns) == 7 and not str(df.columns[0]).isalpha():
+    if "binance" in ten.lower() or "aggTrades" in ten:
+        with z.open(ten) as f:
+            df = pd.read_csv(f, header=None, dtype=str)
+        if not str(df.iloc[0, 1]).replace(".", "").isdigit():
+            df = df.iloc[1:]
+        df = df.iloc[:, :7]
         df.columns = ["agg_trade_id", "price", "quantity", "first_trade_id", "last_trade_id",
-                      "transact_time", "is_buyer_maker"]  # file Binance không có tiêu đề
+                      "transact_time", "is_buyer_maker"]
+        for c in ("price", "quantity"):
+            df[c] = df[c].astype(float)
+        df["transact_time"] = df.transact_time.astype("int64")
     if "is_buyer_maker" in df.columns:  # Binance: người mua là maker → lệnh BÁN chủ động
         bm = df.is_buyer_maker.astype(str).str.lower().isin(["true", "1"])
         df = pd.DataFrame({"side": np.where(bm, "sell", "buy"), "price": df.price,
