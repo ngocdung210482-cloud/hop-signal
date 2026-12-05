@@ -1,0 +1,26 @@
+name: Phan tich tang bang (1 lan)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "phan_tich_bang.py"
+      - ".github/workflows/phan-tich-bang.yml"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas requests numpy
+      - run: python phan_tich_bang.py
+      - run: |
+          git config user.name "phan-tich-bot"
+          git config user.email "phan-tich-bot@users.noreply.github.com"
+          git add phan_tich_bang.txt phan_tich_bang.csv || true
+          git commit -q -m "Kết quả phân tích tảng băng" || exit 0
+          git pull -q --rebase origin main && git push -q
