@@ -1,0 +1,26 @@
+name: Phan tich hoi (1 lan)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "phan_tich_hoi.py"
+      - ".github/workflows/phan-tich-hoi.yml"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas requests numpy
+      - run: python phan_tich_hoi.py
+      - run: |
+          git config user.name "phan-tich-bot"
+          git config user.email "phan-tich-bot@users.noreply.github.com"
+          git add phan_tich_hoi.txt || true
+          git commit -q -m "Kết quả phân tích bò gấu" || exit 0
+          git pull -q --rebase origin main && git push -q
