@@ -1,0 +1,23 @@
+
+===== XRPUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 645 thắng  47% EV1R -0.05 chuỗi thua  9 | EV2R -0.07
+     2020: n= 105 thắng  49% EV1R -0.03 chuỗi thua  7 | EV2R -0.16
+     2021: n=  94 thắng  47% EV1R -0.06 chuỗi thua  8 | EV2R -0.12
+     2022: n=  88 thắng  45% EV1R -0.09 chuỗi thua  9 | EV2R +0.08
+     2023: n=  93 thắng  40% EV1R -0.20 chuỗi thua  6 | EV2R -0.29
+     2024: n=  83 thắng  52% EV1R +0.04 chuỗi thua  5 | EV2R +0.04
+     2025: n=  86 thắng  49% EV1R -0.02 chuỗi thua  6 | EV2R -0.07
+     2026: n=  96 thắng  50% EV1R +0.00 chuỗi thua  4 | EV2R +0.03
+ [T1 cùng hướng · vào ngay] TỔNG n= 687 thắng  47% EV1R -0.07 chuỗi thua  8 | EV2R -0.13
+ [không lọc · limit 50%] TỔNG n=3972 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.07
+ [không lọc · vào ngay] TỔNG n=4263 thắng  48% EV1R -0.03 chuỗi thua 11 | EV2R -0.12
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 645 thắng  47% EV1R -0.05 chuỗi thua  9 | EV2R -0.07
+   2020: n= 105 thắng  49% EV1R -0.03 chuỗi thua  7 | EV2R -0.16
+   2021: n=  94 thắng  47% EV1R -0.06 chuỗi thua  8 | EV2R -0.12
+   2022: n=  88 thắng  45% EV1R -0.09 chuỗi thua  9 | EV2R +0.08
+   2023: n=  93 thắng  40% EV1R -0.20 chuỗi thua  6 | EV2R -0.29
+   2024: n=  83 thắng  52% EV1R +0.04 chuỗi thua  5 | EV2R +0.04
+   2025: n=  86 thắng  49% EV1R -0.02 chuỗi thua  6 | EV2R -0.07
+   2026: n=  96 thắng  50% EV1R +0.00 chuỗi thua  4 | EV2R +0.03
