@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "phan_tich_dai.py"
+      - "phan_tich_bogau.py"
       - ".github/workflows/phan-tich-dai.yml"
 permissions:
   contents: write

@@ -33,22 +33,63 @@ def p(*a):
     log.append(s)
 
 
+def _thang_zip(sym, y, m):
+    import io, zipfile
+    u = f"https://data.binance.vision/data/spot/monthly/klines/{sym}/5m/{sym}-5m-{y}-{m:02d}.zip"
+    for _ in range(4):
+        try:
+            r = requests.get(u, headers=UA, timeout=120)
+            if r.status_code == 404:
+                return []
+            if r.status_code == 200:
+                z = zipfile.ZipFile(io.BytesIO(r.content))
+                with z.open(z.namelist()[0]) as f:
+                    d = pd.read_csv(f, header=None, usecols=range(6))
+                d = d[pd.to_numeric(d[0], errors="coerce").notna()].astype(float)
+                return d.values.tolist()
+        except Exception:  # noqa
+            pass
+        time.sleep(3)
+    raise RuntimeError(f"không tải được {u}")
+
+
 def nen_binance(tu, den, sym="BTCUSDT"):
-    out, t = [], int(tu.timestamp() * 1000)
+    out = []
+    # tháng đã qua → kho lưu trữ (nhanh, chắc); phần còn lại → API (thử lại khi lỗi)
+    dau_thang_nay = pd.Timestamp(den.year, den.month, 1)
+    t = pd.Timestamp(tu.year, tu.month, 1)
+    while t < dau_thang_nay - pd.DateOffset(months=1):
+        out += _thang_zip(sym, t.year, t.month)
+        t += pd.DateOffset(months=1)
+    for k in out:
+        if k[0] > 1e14:
+            k[0] /= 1000  # micro giây → mili giây
+    bat = int(max(t, tu).timestamp() * 1000)
     end = int(den.timestamp() * 1000)
-    while t < end:
-        r = requests.get("https://data-api.binance.vision/api/v3/klines",
-                         params={"symbol": sym, "interval": "5m", "startTime": t, "limit": 1000},
-                         headers=UA, timeout=30)
-        d = r.json()
-        if not isinstance(d, list) or not d:
+    loi = 0
+    while bat < end:
+        try:
+            r = requests.get("https://data-api.binance.vision/api/v3/klines",
+                             params={"symbol": sym, "interval": "5m", "startTime": bat, "limit": 1000},
+                             headers=UA, timeout=30)
+            d = r.json()
+            if not isinstance(d, list):
+                raise RuntimeError(str(d)[:200])
+        except Exception as e:  # noqa
+            loi += 1
+            if loi > 8:
+                raise
+            time.sleep(5 * loi)
+            continue
+        if not d:
             break
-        out += d
-        t = d[-1][0] + 300000
-        time.sleep(0.15)
-    df = pd.DataFrame([{"t": pd.Timestamp(k[0], unit="ms"), "o": float(k[1]), "h": float(k[2]),
-                        "l": float(k[3]), "c": float(k[4]), "v": float(k[5])} for k in out])
-    return df.drop_duplicates("t").sort_values("t").reset_index(drop=True)
+        out += [[float(x) for x in k[:6]] for k in d]
+        bat = int(d[-1][0]) + 300000
+        time.sleep(0.12)
+    df = pd.DataFrame([{"t": pd.Timestamp(int(k[0]), unit="ms"), "o": k[1], "h": k[2], "l": k[3], "c": k[4],
+                        "v": k[5]} for k in out])
+    df = df.drop_duplicates("t").sort_values("t").reset_index(drop=True)
+    return df[(df.t >= tu) & (df.t <= den)].reset_index(drop=True)
 
 
 def gop(b5, rule):
