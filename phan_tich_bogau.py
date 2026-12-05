@@ -33,12 +33,12 @@ def p(*a):
     log.append(s)
 
 
-def nen_binance(tu, den):
+def nen_binance(tu, den, sym="BTCUSDT"):
     out, t = [], int(tu.timestamp() * 1000)
     end = int(den.timestamp() * 1000)
     while t < end:
         r = requests.get("https://data-api.binance.vision/api/v3/klines",
-                         params={"symbol": "BTCUSDT", "interval": "5m", "startTime": t, "limit": 1000},
+                         params={"symbol": sym, "interval": "5m", "startTime": t, "limit": 1000},
                          headers=UA, timeout=30)
         d = r.json()
         if not isinstance(d, list) or not d:
