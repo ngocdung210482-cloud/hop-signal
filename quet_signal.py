@@ -217,6 +217,9 @@ def ghi_bo_loc(t, loai, muc, gia, oi_ch, bl):
 
 # ═════════════ NTFY, TRẠNG THÁI, NHẬT KÝ ═════════════
 def ntfy(topic, title, message, priority=3, tags=None):
+    # 5/12/2026: tắt thông báo bot quét thanh lý (chỉ còn ghi nhật ký); thông báo lệnh chuyển sang bot_vung.py
+    if os.environ.get("QUET_TAT_NTFY", "1") == "1":
+        topic = ""
     if not topic:
         print("[ntfy giả lập]", title, "|", message.replace("\n", " / "))
         return
