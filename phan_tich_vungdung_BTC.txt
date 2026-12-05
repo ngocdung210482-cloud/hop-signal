@@ -1,0 +1,18 @@
+
+===== BTCUSDT — vùng theo luật bò/gấu thắng =====
+ [không lọc     · vào ngay ] n=3941 thắng  49% EV1R -0.01 chuỗi thua 15 | EV2R -0.10
+ [không lọc     · limit 50%] n=3707 thắng  50% EV1R -0.01 chuỗi thua  9 | EV2R -0.07
+ [T1 cùng hướng · vào ngay ] n= 684 thắng  51% EV1R +0.03 chuỗi thua  7 | EV2R -0.08
+ [T1 cùng hướng · limit 50%] n= 638 thắng  51% EV1R +0.03 chuỗi thua 10 | EV2R +0.01
+ [vùng MẠNH     · vào ngay ] n=2433 thắng  58% EV1R +0.16 chuỗi thua  8 | EV2R +0.22
+ [vùng MẠNH     · limit 50%] n=2196 thắng  57% EV1R +0.13 chuỗi thua  7 | EV2R +0.18
+ [MẠNH + T1     · vào ngay ] n= 412 thắng  60% EV1R +0.21 chuỗi thua  7 | EV2R +0.32
+ [MẠNH + T1     · limit 50%] n= 368 thắng  57% EV1R +0.14 chuỗi thua  6 | EV2R +0.28
+  từng năm (T1 · limit 50%):
+     2020: n=  88 thắng  55% EV1R +0.09 chuỗi thua  4 | EV2R -0.14
+     2021: n=  94 thắng  44% EV1R -0.13 chuỗi thua  6 | EV2R -0.11
+     2022: n=  80 thắng  64% EV1R +0.27 chuỗi thua  4 | EV2R +0.38
+     2023: n=  95 thắng  54% EV1R +0.07 chuỗi thua  7 | EV2R +0.23
+     2024: n= 102 thắng  50% EV1R +0.00 chuỗi thua  6 | EV2R -0.27
+     2025: n= 104 thắng  45% EV1R -0.10 chuỗi thua  8 | EV2R -0.05
+     2026: n=  75 thắng  51% EV1R +0.01 chuỗi thua 10 | EV2R +0.18
