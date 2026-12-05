@@ -21,6 +21,6 @@ jobs:
       - run: |
           git config user.name "phan-tich-bot"
           git config user.email "phan-tich-bot@users.noreply.github.com"
-          git add phan_tich_bogau.txt phan_tich_bogau.csv || true
+          git add phan_tich_bogau.txt phan_tich_bogau.csv phan_tich_t1.csv || true
           git commit -q -m "Kết quả phân tích bò gấu" || exit 0
           git pull -q --rebase origin main && git push -q

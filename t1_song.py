@@ -54,7 +54,8 @@ def swings(B):
     return out
 
 
-def cau_truc(B):
+def cau_truc(B, ghi=None):
+    """ghi: nếu là list → ghi (sóng nhỏ, sóng lớn, đáy gần, đỉnh gần) tại mỗi nến (dùng cho phân tích)."""
     sw, n = swings(B), len(B)
 
     def minL(a, b):
@@ -113,6 +114,8 @@ def cau_truc(B):
                 sd = -1
             elif sh and c > sh["p"] and usedH is not sh:
                 strong, usedH = minL(sh["j"], i), sh
+        if ghi is not None:
+            ghi.append((sd, bd, sl["p"] if sl else None, sh["p"] if sh else None))
     ten = {1: "tăng", -1: "giảm", 0: "chưa rõ"}
     return {"nho": ten[sd], "lon": ten[bd], "strong": strong["p"] if strong else None,
             "sh": sh["p"] if sh else None, "sl": sl["p"] if sl else None}

@@ -18,6 +18,8 @@ import numpy as np
 import pandas as pd
 import requests
 
+import t1_song
+
 DIR = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "Mozilla/5.0"}
 HS = 1.15
@@ -35,8 +37,8 @@ def nen_binance(tu, den):
     out, t = [], int(tu.timestamp() * 1000)
     end = int(den.timestamp() * 1000)
     while t < end:
-        r = requests.get("https://fapi.binance.com/fapi/v1/klines",
-                         params={"symbol": "BTCUSDT", "interval": "5m", "startTime": t, "limit": 1500},
+        r = requests.get("https://data-api.binance.vision/api/v3/klines",
+                         params={"symbol": "BTCUSDT", "interval": "5m", "startTime": t, "limit": 1000},
                          headers=UA, timeout=30)
         d = r.json()
         if not isinstance(d, list) or not d:
@@ -245,6 +247,93 @@ def main():
     L_["thang"] = L_.t_vao.dt.strftime("%Y-%m")
     for m, g in L_.groupby("thang"):
         tom(g, m)
+    # ================= T1: sóng 1H hồi xong quay lại xu hướng 4H =================
+    p("\n=== T1: sóng nhỏ 1H hồi xong, đổi lại cùng hướng sóng nhỏ 4H → vào lệnh lúc đóng nến 1H ===")
+    def chuoi(b):
+        g = []
+        t1_song.cau_truc([{"h": x.h, "l": x.l, "c": x.c} for x in b.itertuples()], g)
+        return g
+    s1, s4 = chuoi(b1), chuoi(b4)
+    bd_ = gop(b5, "1D")
+    sD = chuoi(bd_)
+    t4_dong = (b4.t + pd.Timedelta("4h")).values
+    tD_dong = (bd_.t + pd.Timedelta("1D")).values
+    cuoi = {"long": pd.Timestamp(0), "short": pd.Timestamp(0)}
+    T1 = []
+    bat_dau_hoi = None
+    for i in range(1, len(b1)):
+        sd, sd0 = s1[i][0], s1[i - 1][0]
+        if sd != sd0 and sd != 0:
+            pass
+        if sd0 != 0 and sd == -sd0:
+            # đoạn hồi = từ lúc 1H đổi sang chiều sd0 đến i-1
+            k = i - 1
+            while k > 0 and s1[k - 1][0] == sd0:
+                k -= 1
+            t_dong = b1.t.iloc[i] + pd.Timedelta("1h")
+            j4 = np.searchsorted(t4_dong, np.datetime64(t_dong), side="right") - 1
+            jD = np.searchsorted(tD_dong, np.datetime64(t_dong), side="right") - 1
+            if j4 < 0 or jD < 0:
+                continue
+            h4_ = s4[j4][0]
+            if h4_ != sd:
+                continue  # chỉ lấy khi 1H quay lại cùng hướng 4H
+            phia = "long" if sd == 1 else "short"
+            if t_dong < cuoi[phia]:
+                continue
+            j5 = np.searchsorted(T, np.datetime64(t_dong))
+            if j5 >= len(b5):
+                continue
+            vao = b1.c.iloc[i]
+            hoi_lo, hoi_hi = b1.l.iloc[k:i + 1].min(), b1.h.iloc[k:i + 1].max()
+            a = A[j5] if not np.isnan(A[j5]) else 0
+            r = {"t_vao": t_dong, "phia": phia, "ngay": sD[jD][0] == sd, "so_nen_hoi": i - k,
+                 "phien": phien(t_dong)}
+            # vùng: trong lúc hồi có chạm vùng bò (long)/gấu (short) chưa bị chạm trước đó?
+            tz = d[(d.phia == phia) & (d.t_cham >= b1.t.iloc[k]) & (d.t_cham <= t_dong)]
+            r["vung"] = len(tz) > 0
+            for ten_sl, sl in (("a", hoi_lo * 0.9995 if phia == "long" else hoi_hi * 1.0005),
+                               ("b", hoi_lo - HS * a if phia == "long" else hoi_hi + HS * a)):
+                if (vao - sl) * (1 if phia == "long" else -1) <= 0:
+                    r[ten_sl + "1"] = r[ten_sl + "2"] = None
+                    continue
+                r1, r2 = ket_qua(b5, j5 - 1, phia, vao, sl, gio=48)
+                r[ten_sl + "1"], r[ten_sl + "2"], r[ten_sl + "_slpct"] = r1, r2, abs(vao - sl) / vao * 100
+            T1.append(r)
+            cuoi[phia] = t_dong + pd.Timedelta(hours=12)
+    T1 = pd.DataFrame(T1)
+    T1.to_csv(os.path.join(DIR, "phan_tich_t1.csv"), index=False)
+
+    def tom2(df, nhan, sl="a"):
+        if len(df) == 0:
+            p(f"{nhan:34} n=0")
+            return
+        out = []
+        for R in (1, 2):
+            w = df[f"{sl}{R}"].dropna().astype(int).values
+            s_ = mx = 0
+            for v in w:
+                s_ = 0 if v else s_ + 1
+                mx = max(mx, s_)
+            wr = w.mean() if len(w) else float("nan")
+            out.append(f"{R}R: n={len(w)} thắng {wr*100:.0f}% EV {wr*R-(1-wr):+.2f}R chuỗi thua {mx}")
+        p(f"{nhan:34} SL {df[sl+'_slpct'].median():.2f}% | " + " | ".join(out))
+
+    for sl, ten_sl in (("a", "SL dưới/trên đoạn hồi"), ("b", "SL đoạn hồi ∓ 1,15 ATR")):
+        p(f"\n-- {ten_sl} --")
+        tom2(T1, "T1 1H quay lại hướng 4H", sl)
+        tom2(T1[T1.ngay == True], "  + Ngày cùng hướng", sl)
+        tom2(T1[T1.vung == True], "  + lúc hồi có chạm vùng bò/gấu", sl)
+        tom2(T1[(T1.vung == True) & (T1.ngay == True)], "  + vùng + Ngày", sl)
+        for ph in ("long", "short"):
+            tom2(T1[T1.phia == ph], f"  {ph}", sl)
+        for ph in ("Á", "Âu", "Mỹ"):
+            tom2(T1[T1.phien == ph], f"  phiên {ph}", sl)
+    p("\n-- Từng tháng (SL dưới đoạn hồi) --")
+    T1["thang"] = pd.to_datetime(T1.t_vao).dt.strftime("%Y-%m")
+    for m, g in T1.groupby("thang"):
+        tom2(g, m)
+
     with open(os.path.join(DIR, "phan_tich_bogau.txt"), "w") as f:
         f.write("\n".join(log) + "\n")
 
