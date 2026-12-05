@@ -1,0 +1,18 @@
+
+===== SOLUSDT — vùng theo luật bò/gấu thắng =====
+ [không lọc     · vào ngay ] n=3401 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.06
+ [không lọc     · limit 50%] n=3139 thắng  49% EV1R -0.02 chuỗi thua  9 | EV2R -0.05
+ [T1 cùng hướng · vào ngay ] n= 505 thắng  48% EV1R -0.03 chuỗi thua  9 | EV2R -0.02
+ [T1 cùng hướng · limit 50%] n= 470 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.01
+ [vùng MẠNH     · vào ngay ] n=2608 thắng  54% EV1R +0.08 chuỗi thua  8 | EV2R +0.11
+ [vùng MẠNH     · limit 50%] n=2354 thắng  52% EV1R +0.05 chuỗi thua 11 | EV2R +0.07
+ [MẠNH + T1     · vào ngay ] n= 379 thắng  52% EV1R +0.04 chuỗi thua  6 | EV2R +0.13
+ [MẠNH + T1     · limit 50%] n= 353 thắng  50% EV1R +0.01 chuỗi thua  8 | EV2R +0.13
+  từng năm (T1 · limit 50%):
+     2020: n=  10 thắng  50% EV1R +0.00 chuỗi thua  2 | EV2R +0.50
+     2021: n=  83 thắng  51% EV1R +0.01 chuỗi thua  6 | EV2R -0.08
+     2022: n=  87 thắng  51% EV1R +0.01 chuỗi thua  9 | EV2R +0.08
+     2023: n=  73 thắng  44% EV1R -0.12 chuỗi thua  7 | EV2R -0.17
+     2024: n=  78 thắng  50% EV1R +0.00 chuỗi thua  4 | EV2R -0.08
+     2025: n=  83 thắng  45% EV1R -0.11 chuỗi thua 10 | EV2R +0.04
+     2026: n=  56 thắng  52% EV1R +0.04 chuỗi thua  4 | EV2R +0.13
