@@ -1,0 +1,38 @@
+
+=== VÙNG NHỎ 1H ===
+tất cả                                       1R: n=294 thắng 57% EV +0.14R chuỗi thua 5 | 2R thắng 35% EV +0.06R
+thuận sóng nhỏ 4H                            1R: n=162 thắng 56% EV +0.12R chuỗi thua 8 | 2R thắng 34% EV +0.01R
+thuận sóng nhỏ Ngày                          1R: n=139 thắng 58% EV +0.15R chuỗi thua 3 | 2R thắng 37% EV +0.11R
+thuận sóng nhỏ Ngày + 4H                     1R: n=62 thắng 53% EV +0.06R chuỗi thua 7 | 2R thắng 34% EV +0.02R
+ngược sóng nhỏ cả Ngày + 4H                  1R: n=55 thắng 53% EV +0.05R chuỗi thua 4 | 2R thắng 34% EV +0.02R
+thuận sóng nhỏ Ngày + 4H + 1H                1R: n=31 thắng 68% EV +0.35R chuỗi thua 3 | 2R thắng 44% EV +0.33R
+thuận sóng lớn 4H                            1R: n=156 thắng 56% EV +0.12R chuỗi thua 6 | 2R thắng 35% EV +0.04R
+thuận sóng lớn Ngày                          1R: n=141 thắng 54% EV +0.08R chuỗi thua 9 | 2R thắng 34% EV +0.02R
+thuận sóng lớn Ngày + 4H                     1R: n=83 thắng 55% EV +0.11R chuỗi thua 4 | 2R thắng 37% EV +0.12R
+ngược sóng lớn cả Ngày + 4H                  1R: n=80 thắng 62% EV +0.25R chuỗi thua 4 | 2R thắng 42% EV +0.25R
+thuận sóng lớn Ngày + 4H + 1H                1R: n=47 thắng 62% EV +0.23R chuỗi thua 4 | 2R thắng 42% EV +0.26R
+  từng tháng (thuận sóng nhỏ Ngày + 4H):
+   2026-06                                   1R: n=10 thắng 50% EV +0.00R chuỗi thua 3 | 2R thắng 33% EV +0.00R
+   2026-07                                   1R: n=7 thắng 71% EV +0.43R chuỗi thua 1 | 2R thắng 33% EV +0.00R
+   2026-08                                   1R: n=10 thắng 50% EV +0.00R chuỗi thua 3 | 2R thắng 40% EV +0.20R
+   2026-09                                   1R: n=7 thắng 43% EV -0.14R chuỗi thua 2 | 2R thắng 33% EV +0.00R
+   2026-10                                   1R: n=8 thắng 25% EV -0.50R chuỗi thua 5 | 2R thắng 0% EV -1.00R
+   2026-11                                   1R: n=18 thắng 67% EV +0.33R chuỗi thua 3 | 2R thắng 44% EV +0.31R
+   2026-12                                   1R: n=2 thắng 50% EV +0.00R chuỗi thua 1 | 2R thắng 50% EV +0.50R
+
+=== VÙNG LỚN 4H ===
+tất cả                                       1R: n=41 thắng 46% EV -0.07R chuỗi thua 3 | 2R thắng 26% EV -0.21R
+thuận sóng nhỏ 4H                            1R: n=15 thắng 40% EV -0.20R chuỗi thua 5 | 2R thắng 20% EV -0.40R
+thuận sóng nhỏ Ngày                          1R: n=22 thắng 55% EV +0.09R chuỗi thua 2 | 2R thắng 32% EV -0.05R
+thuận sóng nhỏ Ngày + 4H                     1R: n=6 thắng 50% EV +0.00R chuỗi thua 2 | 2R thắng 17% EV -0.50R
+ngược sóng nhỏ cả Ngày + 4H                  1R: n=10 thắng 40% EV -0.20R chuỗi thua 2 | 2R thắng 20% EV -0.40R
+thuận sóng nhỏ Ngày + 4H + 1H                1R: n=3 thắng 67% EV +0.33R chuỗi thua 1 | 2R thắng 33% EV +0.00R
+thuận sóng lớn 4H                            1R: n=16 thắng 50% EV +0.00R chuỗi thua 3 | 2R thắng 27% EV -0.20R
+thuận sóng lớn Ngày                          1R: n=23 thắng 43% EV -0.13R chuỗi thua 4 | 2R thắng 29% EV -0.14R
+thuận sóng lớn Ngày + 4H                     1R: n=9 thắng 33% EV -0.33R chuỗi thua 3 | 2R thắng 22% EV -0.33R
+ngược sóng lớn cả Ngày + 4H                  1R: n=11 thắng 36% EV -0.27R chuỗi thua 3 | 2R thắng 18% EV -0.45R
+thuận sóng lớn Ngày + 4H + 1H                1R: n=6 thắng 33% EV -0.33R chuỗi thua 3 | 2R thắng 17% EV -0.50R
+  từng tháng (thuận sóng nhỏ Ngày + 4H):
+   2026-07                                   1R: n=2 thắng 0% EV -1.00R chuỗi thua 2 | 2R thắng 0% EV -1.00R
+   2026-10                                   1R: n=2 thắng 50% EV +0.00R chuỗi thua 1 | 2R thắng 0% EV -1.00R
+   2026-11                                   1R: n=2 thắng 100% EV +1.00R chuỗi thua 0 | 2R thắng 50% EV +0.50R
