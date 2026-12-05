@@ -94,6 +94,8 @@ def gop_ngay(raw):
     ts = df[col("created_time", "time", "ts")].astype("int64")
     if ts.max() < 1e12:
         ts = ts * 1000
+    elif ts.max() > 1e14:  # micro giây
+        ts = ts // 1000
     m = (ts // 60000).astype("int64")
     pb = (np.floor(px / DAI) * DAI).astype("int64")
     g = pd.DataFrame({"m": m, "pb": pb, "sell": np.where(side == "sell", sz, 0.0),
