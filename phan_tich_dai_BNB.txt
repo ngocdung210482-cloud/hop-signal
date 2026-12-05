@@ -1,0 +1,23 @@
+
+===== BNBUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 667 thắng  49% EV1R -0.01 chuỗi thua  8 | EV2R -0.04
+     2020: n=  91 thắng  56% EV1R +0.12 chuỗi thua  4 | EV2R +0.16
+     2021: n= 100 thắng  47% EV1R -0.06 chuỗi thua  7 | EV2R -0.04
+     2022: n= 101 thắng  48% EV1R -0.05 chuỗi thua  6 | EV2R -0.07
+     2023: n= 103 thắng  50% EV1R -0.01 chuỗi thua  6 | EV2R -0.04
+     2024: n=  93 thắng  48% EV1R -0.03 chuỗi thua  4 | EV2R +0.00
+     2025: n=  96 thắng  47% EV1R -0.06 chuỗi thua  6 | EV2R -0.24
+     2026: n=  83 thắng  52% EV1R +0.04 chuỗi thua  8 | EV2R -0.04
+ [T1 cùng hướng · vào ngay] TỔNG n= 708 thắng  49% EV1R -0.01 chuỗi thua  7 | EV2R -0.08
+ [không lọc · limit 50%] TỔNG n=3973 thắng  50% EV1R +0.00 chuỗi thua  8 | EV2R -0.05
+ [không lọc · vào ngay] TỔNG n=4273 thắng  49% EV1R -0.01 chuỗi thua 10 | EV2R -0.11
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 667 thắng  49% EV1R -0.01 chuỗi thua  8 | EV2R -0.04
+   2020: n=  91 thắng  56% EV1R +0.12 chuỗi thua  4 | EV2R +0.16
+   2021: n= 100 thắng  47% EV1R -0.06 chuỗi thua  7 | EV2R -0.04
+   2022: n= 101 thắng  48% EV1R -0.05 chuỗi thua  6 | EV2R -0.07
+   2023: n= 103 thắng  50% EV1R -0.01 chuỗi thua  6 | EV2R -0.04
+   2024: n=  93 thắng  48% EV1R -0.03 chuỗi thua  4 | EV2R +0.00
+   2025: n=  96 thắng  47% EV1R -0.06 chuỗi thua  6 | EV2R -0.24
+   2026: n=  83 thắng  52% EV1R +0.04 chuỗi thua  8 | EV2R -0.04
