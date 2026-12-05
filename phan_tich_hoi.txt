@@ -1,0 +1,38 @@
+
+===== Xu hướng Ngày+4H cùng hướng, 1H đang hồi =====
+15m quay lại xu hướng (SL đáy/đỉnh hồi)  SL 1.04% | 1R: n=29 thắng 24% EV -0.52R chuỗi thua 9 | 2R: n=29 thắng 14% EV -0.59R chuỗi thua 21
+15m quay lại xu hướng (SL hồi ∓1,15 ATR) SL 1.12% | 1R: n=29 thắng 24% EV -0.52R chuỗi thua 9 | 2R: n=29 thắng 10% EV -0.69R chuỗi thua 21
+chạm vùng + bứt 1,15 ATR (SL đáy/đỉnh hồi) SL 0.49% | 1R: n=39 thắng 46% EV -0.08R chuỗi thua 4 | 2R: n=35 thắng 29% EV -0.14R chuỗi thua 10
+chạm vùng + 15m quay lại (SL đáy/đỉnh hồi) SL 1.01% | 1R: n=27 thắng 22% EV -0.56R chuỗi thua 9 | 2R: n=27 thắng 11% EV -0.67R chuỗi thua 20
+chạm vùng + 15m quay lại (SL hồi ∓1,15 ATR) SL 1.10% | 1R: n=27 thắng 22% EV -0.56R chuỗi thua 9 | 2R: n=27 thắng 11% EV -0.67R chuỗi thua 20
+
+===== Xu hướng chỉ 4H cùng hướng, 1H đang hồi =====
+15m quay lại xu hướng (SL đáy/đỉnh hồi)  SL 1.25% | 1R: n=71 thắng 42% EV -0.15R chuỗi thua 7 | 2R: n=66 thắng 26% EV -0.23R chuỗi thua 17
+15m quay lại xu hướng (SL hồi ∓1,15 ATR) SL 1.32% | 1R: n=71 thắng 42% EV -0.15R chuỗi thua 7 | 2R: n=66 thắng 21% EV -0.36R chuỗi thua 17
+chạm vùng + bứt 1,15 ATR (SL đáy/đỉnh hồi) SL 0.48% | 1R: n=79 thắng 46% EV -0.09R chuỗi thua 8 | 2R: n=71 thắng 24% EV -0.28R chuỗi thua 15
+chạm vùng + 15m quay lại (SL đáy/đỉnh hồi) SL 1.30% | 1R: n=64 thắng 38% EV -0.25R chuỗi thua 7 | 2R: n=59 thắng 20% EV -0.39R chuỗi thua 15
+chạm vùng + 15m quay lại (SL hồi ∓1,15 ATR) SL 1.44% | 1R: n=64 thắng 38% EV -0.25R chuỗi thua 7 | 2R: n=59 thắng 19% EV -0.44R chuỗi thua 15
+
+===== Từng tháng (Ngày+4H) =====
+-- 15m quay lại xu hướng
+   2026-06                               SL 0.86% | 1R: n=4 thắng 50% EV +0.00R chuỗi thua 2 | 2R: n=4 thắng 25% EV -0.25R chuỗi thua 2
+   2026-07                               SL 1.00% | 1R: n=5 thắng 20% EV -0.60R chuỗi thua 4 | 2R: n=5 thắng 0% EV -1.00R chuỗi thua 5
+   2026-08                               SL 1.79% | 1R: n=1 thắng 0% EV -1.00R chuỗi thua 1 | 2R: n=1 thắng 0% EV -1.00R chuỗi thua 1
+   2026-09                               SL 1.26% | 1R: n=8 thắng 12% EV -0.75R chuỗi thua 4 | 2R: n=8 thắng 0% EV -1.00R chuỗi thua 8
+   2026-10                               SL 0.72% | 1R: n=5 thắng 0% EV -1.00R chuỗi thua 5 | 2R: n=5 thắng 0% EV -1.00R chuỗi thua 5
+   2026-11                               SL 1.05% | 1R: n=6 thắng 50% EV +0.00R chuỗi thua 1 | 2R: n=6 thắng 50% EV +0.50R chuỗi thua 1
+-- chạm vùng + bứt 1,15 ATR
+   2026-06                               SL 0.54% | 1R: n=4 thắng 50% EV +0.00R chuỗi thua 2 | 2R: n=4 thắng 50% EV +0.50R chuỗi thua 2
+   2026-07                               SL 0.42% | 1R: n=6 thắng 67% EV +0.33R chuỗi thua 1 | 2R: n=5 thắng 20% EV -0.40R chuỗi thua 4
+   2026-08                               SL 0.67% | 1R: n=2 thắng 50% EV +0.00R chuỗi thua 1 | 2R: n=1 thắng 0% EV -1.00R chuỗi thua 1
+   2026-09                               SL 0.34% | 1R: n=7 thắng 43% EV -0.14R chuỗi thua 2 | 2R: n=7 thắng 43% EV +0.29R chuỗi thua 2
+   2026-10                               SL 0.47% | 1R: n=8 thắng 25% EV -0.50R chuỗi thua 4 | 2R: n=7 thắng 0% EV -1.00R chuỗi thua 7
+   2026-11                               SL 0.82% | 1R: n=11 thắng 55% EV +0.09R chuỗi thua 3 | 2R: n=10 thắng 40% EV +0.20R chuỗi thua 4
+   2026-12                               SL 0.49% | 1R: n=1 thắng 0% EV -1.00R chuỗi thua 1 | 2R: n=1 thắng 0% EV -1.00R chuỗi thua 1
+-- chạm vùng + 15m quay lại
+   2026-06                               SL 0.86% | 1R: n=4 thắng 50% EV +0.00R chuỗi thua 2 | 2R: n=4 thắng 25% EV -0.25R chuỗi thua 2
+   2026-07                               SL 1.00% | 1R: n=5 thắng 20% EV -0.60R chuỗi thua 4 | 2R: n=5 thắng 0% EV -1.00R chuỗi thua 5
+   2026-08                               SL 1.79% | 1R: n=1 thắng 0% EV -1.00R chuỗi thua 1 | 2R: n=1 thắng 0% EV -1.00R chuỗi thua 1
+   2026-09                               SL 1.34% | 1R: n=7 thắng 14% EV -0.71R chuỗi thua 3 | 2R: n=7 thắng 0% EV -1.00R chuỗi thua 7
+   2026-10                               SL 0.72% | 1R: n=5 thắng 0% EV -1.00R chuỗi thua 5 | 2R: n=5 thắng 0% EV -1.00R chuỗi thua 5
+   2026-11                               SL 0.92% | 1R: n=5 thắng 40% EV -0.20R chuỗi thua 1 | 2R: n=5 thắng 40% EV +0.20R chuỗi thua 1
