@@ -1,0 +1,23 @@
+
+===== BTCUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 706 thắng  50% EV1R +0.01 chuỗi thua 10 | EV2R -0.04
+     2020: n= 107 thắng  50% EV1R +0.01 chuỗi thua  6 | EV2R -0.10
+     2021: n=  93 thắng  46% EV1R -0.08 chuỗi thua  7 | EV2R -0.03
+     2022: n= 101 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.06
+     2023: n= 105 thắng  56% EV1R +0.12 chuỗi thua  7 | EV2R +0.05
+     2024: n= 113 thắng  46% EV1R -0.08 chuỗi thua  6 | EV2R -0.24
+     2025: n= 106 thắng  52% EV1R +0.04 chuỗi thua  6 | EV2R +0.01
+     2026: n=  81 thắng  54% EV1R +0.09 chuỗi thua  5 | EV2R +0.15
+ [T1 cùng hướng · vào ngay] TỔNG n= 742 thắng  50% EV1R -0.01 chuỗi thua  9 | EV2R -0.09
+ [không lọc · limit 50%] TỔNG n=4197 thắng  49% EV1R -0.02 chuỗi thua  9 | EV2R -0.08
+ [không lọc · vào ngay] TỔNG n=4495 thắng  49% EV1R -0.02 chuỗi thua 14 | EV2R -0.08
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 706 thắng  50% EV1R +0.01 chuỗi thua 10 | EV2R -0.04
+   2020: n= 107 thắng  50% EV1R +0.01 chuỗi thua  6 | EV2R -0.10
+   2021: n=  93 thắng  46% EV1R -0.08 chuỗi thua  7 | EV2R -0.03
+   2022: n= 101 thắng  49% EV1R -0.03 chuỗi thua 10 | EV2R -0.06
+   2023: n= 105 thắng  56% EV1R +0.12 chuỗi thua  7 | EV2R +0.05
+   2024: n= 113 thắng  46% EV1R -0.08 chuỗi thua  6 | EV2R -0.24
+   2025: n= 106 thắng  52% EV1R +0.04 chuỗi thua  6 | EV2R +0.01
+   2026: n=  81 thắng  54% EV1R +0.09 chuỗi thua  5 | EV2R +0.15
