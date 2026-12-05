@@ -1,0 +1,30 @@
+
+===== BTCUSDT (6 tháng) =====
+ [tất cả]
+  vào ngay khi bứt 1,15 ATR      SL 0.51% | 1R: n=327 thắng 56% EV +0.11R chuỗi thua 5 | 2R thắng 36% EV +0.07R
+  limit ở mép vùng               SL 0.29% · khớp 76% số lần bứt | 1R: n=276 thắng 51% EV +0.02R chuỗi thua 5 | 2R thắng 34% EV +0.01R
+  limit 50% cú bứt               SL 0.39% · khớp 88% số lần bứt | 1R: n=305 thắng 54% EV +0.08R chuỗi thua 6 | 2R thắng 34% EV +0.03R
+ [T1 Ngày/4H/1H cùng hướng]
+  vào ngay khi bứt 1,15 ATR      SL 0.67% | 1R: n=37 thắng 59% EV +0.19R chuỗi thua 3 | 2R thắng 41% EV +0.24R
+  limit ở mép vùng               SL 0.34% · khớp 72% số lần bứt | 1R: n=29 thắng 55% EV +0.10R chuỗi thua 4 | 2R thắng 36% EV +0.07R
+  limit 50% cú bứt               SL 0.52% · khớp 94% số lần bứt | 1R: n=35 thắng 63% EV +0.26R chuỗi thua 4 | 2R thắng 46% EV +0.37R
+
+===== ETHUSDT (6 tháng) =====
+ [tất cả]
+  vào ngay khi bứt 1,15 ATR      SL 0.67% | 1R: n=318 thắng 49% EV -0.03R chuỗi thua 8 | 2R thắng 32% EV -0.05R
+  limit ở mép vùng               SL 0.37% · khớp 80% số lần bứt | 1R: n=275 thắng 48% EV -0.04R chuỗi thua 6 | 2R thắng 34% EV +0.01R
+  limit 50% cú bứt               SL 0.53% · khớp 89% số lần bứt | 1R: n=301 thắng 49% EV -0.02R chuỗi thua 7 | 2R thắng 29% EV -0.12R
+ [T1 Ngày/4H/1H cùng hướng]
+  vào ngay khi bứt 1,15 ATR      SL 0.67% | 1R: n=48 thắng 46% EV -0.08R chuỗi thua 5 | 2R thắng 29% EV -0.14R
+  limit ở mép vùng               SL 0.34% · khớp 77% số lần bứt | 1R: n=37 thắng 43% EV -0.14R chuỗi thua 5 | 2R thắng 31% EV -0.08R
+  limit 50% cú bứt               SL 0.53% · khớp 89% số lần bứt | 1R: n=43 thắng 51% EV +0.02R chuỗi thua 4 | 2R thắng 28% EV -0.15R
+
+===== SOLUSDT (6 tháng) =====
+ [tất cả]
+  vào ngay khi bứt 1,15 ATR      SL 0.81% | 1R: n=322 thắng 54% EV +0.07R chuỗi thua 6 | 2R thắng 31% EV -0.06R
+  limit ở mép vùng               SL 0.44% · khớp 75% số lần bứt | 1R: n=266 thắng 52% EV +0.05R chuỗi thua 6 | 2R thắng 33% EV -0.02R
+  limit 50% cú bứt               SL 0.62% · khớp 88% số lần bứt | 1R: n=292 thắng 50% EV +0.01R chuỗi thua 6 | 2R thắng 33% EV -0.01R
+ [T1 Ngày/4H/1H cùng hướng]
+  vào ngay khi bứt 1,15 ATR      SL 0.96% | 1R: n=38 thắng 61% EV +0.21R chuỗi thua 3 | 2R thắng 42% EV +0.26R
+  limit ở mép vùng               SL 0.48% · khớp 77% số lần bứt | 1R: n=29 thắng 55% EV +0.10R chuỗi thua 3 | 2R thắng 46% EV +0.39R
+  limit 50% cú bứt               SL 0.67% · khớp 87% số lần bứt | 1R: n=32 thắng 62% EV +0.25R chuỗi thua 3 | 2R thắng 45% EV +0.34R
