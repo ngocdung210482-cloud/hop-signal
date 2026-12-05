@@ -1,0 +1,18 @@
+
+===== ETHUSDT — vùng theo luật bò/gấu thắng =====
+ [không lọc     · vào ngay ] n=3883 thắng  49% EV1R -0.02 chuỗi thua 10 | EV2R -0.05
+ [không lọc     · limit 50%] n=3594 thắng  49% EV1R -0.02 chuỗi thua 13 | EV2R -0.04
+ [T1 cùng hướng · vào ngay ] n= 664 thắng  49% EV1R -0.02 chuỗi thua  9 | EV2R -0.01
+ [T1 cùng hướng · limit 50%] n= 613 thắng  50% EV1R -0.00 chuỗi thua 10 | EV2R -0.03
+ [vùng MẠNH     · vào ngay ] n=2680 thắng  57% EV1R +0.14 chuỗi thua  7 | EV2R +0.21
+ [vùng MẠNH     · limit 50%] n=2393 thắng  56% EV1R +0.12 chuỗi thua  8 | EV2R +0.18
+ [MẠNH + T1     · vào ngay ] n= 440 thắng  56% EV1R +0.12 chuỗi thua  6 | EV2R +0.25
+ [MẠNH + T1     · limit 50%] n= 391 thắng  55% EV1R +0.09 chuỗi thua  8 | EV2R +0.15
+  từng năm (T1 · limit 50%):
+     2020: n= 107 thắng  50% EV1R -0.01 chuỗi thua  5 | EV2R +0.01
+     2021: n=  89 thắng  56% EV1R +0.12 chuỗi thua  3 | EV2R +0.06
+     2022: n=  60 thắng  58% EV1R +0.17 chuỗi thua  3 | EV2R +0.15
+     2023: n=  99 thắng  36% EV1R -0.27 chuỗi thua  9 | EV2R -0.27
+     2024: n=  82 thắng  48% EV1R -0.05 chuỗi thua  6 | EV2R -0.25
+     2025: n=  91 thắng  52% EV1R +0.03 chuỗi thua 10 | EV2R +0.15
+     2026: n=  85 thắng  54% EV1R +0.08 chuỗi thua  4 | EV2R +0.01
