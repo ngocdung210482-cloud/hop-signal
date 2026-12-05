@@ -1,12 +1,12 @@
-Chạy lúc 07:22 05/12 (giờ VN)
+Chạy lúc 07:52 05/12 (giờ VN)
 Nến 15m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&limit=100
 Nến 15m: lấy từ OKX Futures — OK (99 nến)
 OI: Binance lỗi — 451 Client Error:  for url: https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&limit=13
-OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi -1.43%
+OI (BTC): lấy từ OKX — OK, 1 giờ thay đổi +0.01%
 Squeeze: đang theo dõi 1 sự kiện
 Nến 4h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=100
 Nến 4h: lấy từ OKX Futures — OK (99 nến)
-Thanh lý thật OKX: +111 lệnh mới; hệ số quy ra toàn thị trường: 4.8
+Thanh lý thật OKX: +15 lệnh mới; hệ số quy ra toàn thị trường: 7.09
 Nến 1h: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&limit=100
 Nến 1h: lấy từ OKX Futures — OK (99 nến)
 Nến 1d: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=400
@@ -19,19 +19,19 @@ Sóng T1: Ngày giảm, 4H giảm, 1H giảm
   T1 Ngày: 399 nến · sóng nhỏ giảm (đổi khi vượt 62249) · sóng lớn giảm (mốc gốc 62249)
   T1 4H: 599 nến · sóng nhỏ giảm (đổi khi vượt 60751) · sóng lớn giảm (mốc gốc 61500)
   T1 1H: 599 nến · sóng nhỏ giảm (đổi khi vượt 52762) · sóng lớn giảm (mốc gốc 52762)
-Chạm cụm: đang theo dõi 19 lần chạm
+Chạm cụm: đang theo dõi 17 lần chạm
 Đợt quét: nhịp len, đã quét 0 cụm
 Nến 5m: Binance Futures lỗi — 451 Client Error:  for url: https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=100
 Nến 5m: lấy từ OKX Futures — OK (99 nến)
-Kế hoạch chờ: đang theo dõi 65
+Kế hoạch chờ: đang theo dõi 71
 Quyền chọn: đã gửi (2 kỳ)
-CVD 1 giờ: -1591 BTC (mua chủ động 48%)
-Funding: -0.0028%
+CVD 1 giờ: -117 BTC (mua chủ động 50%)
+Funding: -0.0029%
 
-Giá BTC: 44.731 (nguồn OKX Futures)
-OI 1 giờ (BTC): -1.43% (nguồn OKX)
-CVD 1 giờ: -1591 BTC, mua chủ động 48%
-Funding: -0.0028%
+Giá BTC: 44.547 (nguồn OKX Futures)
+OI 1 giờ (BTC): +0.01% (nguồn OKX)
+CVD 1 giờ: -117 BTC, mua chủ động 50%
+Funding: -0.0029%
 
 Vùng:
 • Vùng gấu 4H 62.000–63.500
@@ -39,7 +39,6 @@ Vùng:
 • Vùng bò 4H (đóng cửa 59.065) 58.727–59.065
 • Vùng bò 4H (đóng cửa 58.309) 58.189–58.309
 Cụm đang canh:
-• long 44.470: đang canh
 • long 44.067: đang canh
 • long 43.180: đang canh
 • short 45.840: đang canh
@@ -49,14 +48,14 @@ Cụm đang canh:
 • short 51.725: đang canh
 • short 52.128: đang canh
 • short 53.256: đang canh
-• short 53.740: đang canh
+• short 53.659: đang canh
 
 Kế hoạch chờ:
-🔴 SHORT (TP 44.537):
-   • cụm gần 45.840 (44.9M), SL 46.115 → 4.7R
-   • cụm lớn 53.256 (102.2M), SL 53.794 → 16.2R
-   • mép dải 45.840 (44.9M), SL 46.115 → 4.7R
+🔴 SHORT (TP 44.133):
+   • cụm gần 45.840 (44.9M), SL 46.115 → 6.2R
+   • cụm lớn 53.256 (102.2M), SL 53.713 → 20.0R
+   • mép dải 45.840 (44.9M), SL 46.115 → 6.2R
 🟢 LONG (TP 45.771):
-   • cụm gần 44.470 (89.8M), SL 44.023 → 2.9R
-   • cụm lớn 44.470 (89.8M), SL 44.023 → 2.9R
-   • mép dải 44.470 (89.8M), SL 44.023 → 2.9R
+   • cụm gần 44.067 (44.9M), SL 43.803 → 6.4R
+   • cụm lớn 44.067 (44.9M), SL 43.803 → 6.4R
+   • mép dải 44.067 (44.9M), SL 43.803 → 6.4R
