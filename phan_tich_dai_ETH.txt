@@ -1,0 +1,13 @@
+
+===== ETHUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 150 thắng  49% EV1R -0.01 chuỗi thua  6 | EV2R +0.04
+     2020: n= 111 thắng  46% EV1R -0.08 chuỗi thua  6 | EV2R -0.08
+     2021: n=  39 thắng  59% EV1R +0.18 chuỗi thua  3 | EV2R +0.37
+ [T1 cùng hướng · vào ngay] TỔNG n= 170 thắng  55% EV1R +0.11 chuỗi thua  5 | EV2R +0.13
+ [không lọc · limit 50%] TỔNG n= 721 thắng  52% EV1R +0.04 chuỗi thua  9 | EV2R -0.00
+ [không lọc · vào ngay] TỔNG n= 795 thắng  53% EV1R +0.07 chuỗi thua  8 | EV2R +0.01
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 150 thắng  49% EV1R -0.01 chuỗi thua  6 | EV2R +0.04
+   2020: n= 111 thắng  46% EV1R -0.08 chuỗi thua  6 | EV2R -0.08
+   2021: n=  39 thắng  59% EV1R +0.18 chuỗi thua  3 | EV2R +0.37
