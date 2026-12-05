@@ -122,3 +122,5 @@ cham_luc_vn,phien,phia,cum,trieu_usd,xu_huong_4h,thuan_nguoc,kl_so_voi_tb_24h,ma
 19:15 04/12,Mỹ,short,52110,127.8,giảm,thuận,1.8,1.2,20.28,0.88,1.2,1.2,1.2,1.2,3.84,18.4,False,False,False,220.8,2,2,giảm/giảm/giảm,3.6
 19:15 04/12,Mỹ,short,52330,46.5,giảm,thuận,1.8,0.78,20.62,0.45,0.45,0.78,0.78,0.78,3.84,18.4,True,False,False,220.8,3,2,giảm/giảm/giảm,3.6
 20:30 04/12,Mỹ,short,52605,63.9,giảm,thuận,1.8,0.25,21.03,0.25,0.25,0.25,0.25,0.25,0.63,4.7,False,False,False,0.0,2,2,giảm/giảm/giảm,3.9
+23:30 04/12,Mỹ,long,50707,86.4,giảm,ngược,1.0,18.08,0.37,,,,,,2.39,17.9,False,True,False,0.0,1,0,giảm/giảm/giảm,1.1
+23:30 04/12,Mỹ,long,50546,60.5,giảm,ngược,1.0,17.82,0.69,0.05,,,,,2.39,17.9,False,False,False,0.0,0,0,giảm/giảm/giảm,1.1
