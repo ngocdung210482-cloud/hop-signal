@@ -1,0 +1,23 @@
+
+===== ADAUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 658 thắng  47% EV1R -0.06 chuỗi thua 12 | EV2R -0.11
+     2020: n=  77 thắng  42% EV1R -0.17 chuỗi thua  6 | EV2R -0.26
+     2021: n=  89 thắng  36% EV1R -0.28 chuỗi thua  6 | EV2R -0.42
+     2022: n=  93 thắng  55% EV1R +0.10 chuỗi thua  7 | EV2R +0.00
+     2023: n= 105 thắng  50% EV1R -0.01 chuỗi thua  5 | EV2R +0.02
+     2024: n=  91 thắng  37% EV1R -0.25 chuỗi thua 12 | EV2R -0.39
+     2025: n= 112 thắng  52% EV1R +0.04 chuỗi thua  7 | EV2R +0.11
+     2026: n=  91 thắng  55% EV1R +0.10 chuỗi thua  4 | EV2R +0.05
+ [T1 cùng hướng · vào ngay] TỔNG n= 699 thắng  48% EV1R -0.04 chuỗi thua 10 | EV2R -0.13
+ [không lọc · limit 50%] TỔNG n=3993 thắng  51% EV1R +0.01 chuỗi thua 10 | EV2R -0.03
+ [không lọc · vào ngay] TỔNG n=4310 thắng  50% EV1R -0.00 chuỗi thua  9 | EV2R -0.09
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 658 thắng  47% EV1R -0.06 chuỗi thua 12 | EV2R -0.11
+   2020: n=  77 thắng  42% EV1R -0.17 chuỗi thua  6 | EV2R -0.26
+   2021: n=  89 thắng  36% EV1R -0.28 chuỗi thua  6 | EV2R -0.42
+   2022: n=  93 thắng  55% EV1R +0.10 chuỗi thua  7 | EV2R +0.00
+   2023: n= 105 thắng  50% EV1R -0.01 chuỗi thua  5 | EV2R +0.02
+   2024: n=  91 thắng  37% EV1R -0.25 chuỗi thua 12 | EV2R -0.39
+   2025: n= 112 thắng  52% EV1R +0.04 chuỗi thua  7 | EV2R +0.11
+   2026: n=  91 thắng  55% EV1R +0.10 chuỗi thua  4 | EV2R +0.05
