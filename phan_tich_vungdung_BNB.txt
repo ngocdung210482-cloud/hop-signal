@@ -1,0 +1,18 @@
+
+===== BNBUSDT — vùng theo luật bò/gấu thắng =====
+ [không lọc     · vào ngay ] n=3962 thắng  50% EV1R +0.00 chuỗi thua 12 | EV2R -0.06
+ [không lọc     · limit 50%] n=3657 thắng  51% EV1R +0.01 chuỗi thua 15 | EV2R -0.02
+ [T1 cùng hướng · vào ngay ] n= 670 thắng  50% EV1R -0.01 chuỗi thua 11 | EV2R +0.02
+ [T1 cùng hướng · limit 50%] n= 615 thắng  50% EV1R -0.01 chuỗi thua  8 | EV2R -0.03
+ [vùng MẠNH     · vào ngay ] n=2673 thắng  58% EV1R +0.15 chuỗi thua  8 | EV2R +0.21
+ [vùng MẠNH     · limit 50%] n=2384 thắng  56% EV1R +0.11 chuỗi thua  8 | EV2R +0.18
+ [MẠNH + T1     · vào ngay ] n= 457 thắng  58% EV1R +0.15 chuỗi thua  8 | EV2R +0.23
+ [MẠNH + T1     · limit 50%] n= 411 thắng  54% EV1R +0.07 chuỗi thua  8 | EV2R +0.13
+  từng năm (T1 · limit 50%):
+     2020: n=  82 thắng  50% EV1R +0.00 chuỗi thua  5 | EV2R +0.00
+     2021: n=  94 thắng  47% EV1R -0.06 chuỗi thua  7 | EV2R -0.23
+     2022: n=  89 thắng  46% EV1R -0.08 chuỗi thua  7 | EV2R -0.10
+     2023: n=  95 thắng  57% EV1R +0.14 chuỗi thua  7 | EV2R -0.03
+     2024: n=  89 thắng  57% EV1R +0.15 chuỗi thua  8 | EV2R +0.07
+     2025: n=  85 thắng  48% EV1R -0.04 chuỗi thua  4 | EV2R +0.13
+     2026: n=  81 thắng  41% EV1R -0.19 chuỗi thua  6 | EV2R -0.06
