@@ -28,9 +28,10 @@ def kq(H, L, T, j0, phia, vao, sl, gio=12):
         out.append(r)
     return out
 
-def chay(sym):
+def chay(sym, tu=None):
     den = pd.Timestamp.utcnow().tz_localize(None).floor("5min")
-    b5 = pb.nen_binance(den - pd.Timedelta(days=330), den, sym)
+    tu = tu or den - pd.Timedelta(days=183)
+    b5 = pb.nen_binance(tu - pd.Timedelta(days=150), den, sym)
     tr = pd.concat([b5.h - b5.l, (b5.h - b5.c.shift()).abs(), (b5.l - b5.c.shift()).abs()], axis=1).max(axis=1)
     b5["atr"] = tr.rolling(14).mean().shift(1)
     T, C, H, L, A = b5.t.values, b5.c.values, b5.h.values, b5.l.values, b5.atr.values
@@ -45,7 +46,7 @@ def chay(sym):
     b1 = pb.gop(b5, "1h")
     h1, l1 = pb.swings(b1)
     Z = pd.DataFrame(pb.vung(b1, l1, "long", "1h") + pb.vung(b1, h1, "short", "1h")).sort_values("t_hl")
-    bat_dau = np.datetime64(den - pd.Timedelta(days=183))
+    bat_dau = np.datetime64(tu)
     rows = []
     for _, z in Z.iterrows():
         if np.datetime64(z.t_hl) < bat_dau: continue

@@ -1,0 +1,30 @@
+name: Phan tich dai han (1 lan)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "phan_tich_dai.py"
+      - ".github/workflows/phan-tich-dai.yml"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        sym: [BTCUSDT, SOLUSDT, ETHUSDT, BNBUSDT, XRPUSDT, DOGEUSDT, ADAUSDT]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas requests numpy
+      - run: python phan_tich_dai.py ${{ matrix.sym }}
+      - run: |
+          git config user.name "phan-tich-bot"
+          git config user.email "phan-tich-bot@users.noreply.github.com"
+          git add phan_tich_dai_*.txt phan_tich_dai_*.csv || true
+          git commit -q -m "Kết quả kiểm tra dài hạn ${{ matrix.sym }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((RANDOM % 20 + 5)); done
