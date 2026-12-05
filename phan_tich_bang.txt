@@ -1,0 +1,50 @@
+đã đọc 2026-11-13 1440 phút
+đã đọc 2026-11-14 1440 phút
+đã đọc 2026-11-15 1440 phút
+đã đọc 2026-11-16 1440 phút
+đã đọc 2026-11-17 1440 phút
+đã đọc 2026-11-18 1440 phút
+đã đọc 2026-11-19 1440 phút
+đã đọc 2026-11-20 1440 phút
+đã đọc 2026-11-21 1440 phút
+đã đọc 2026-11-22 1440 phút
+đã đọc 2026-11-23 1440 phút
+đã đọc 2026-11-24 1440 phút
+đã đọc 2026-11-25 1440 phút
+đã đọc 2026-11-26 1440 phút
+đã đọc 2026-11-27 1440 phút
+đã đọc 2026-11-28 1440 phút
+đã đọc 2026-11-29 1440 phút
+đã đọc 2026-11-30 1440 phút
+đã đọc 2026-12-01 1440 phút
+đã đọc 2026-12-02 1440 phút
+đã đọc 2026-12-03 1440 phút
+đã đọc 2026-12-04 1440 phút
+nguồn: https://static.okx.com/cdn/okex/traderecords/trades/daily/20261204/BTC-USDT-SWAP-trades-2026-12-04.zip
+số cửa sổ có đáy/đỉnh giữ được: 7587
+
+=== PHẦN A: mọi sự kiện hấp thụ (≈3 tuần), vào khi bứt 1,15 ATR ===
+(K = lượng khớp dồn vào dải đáy/đỉnh trong 15p so với trung vị tổng 15p của 24h trước)
+K≥0 (tất cả)                       1R: n=80 thắng 56% EV +0.12R chuỗi thua 4 | 2R: n=74 thắng 34% EV +0.01R chuỗi thua 8
+   K≥0 long                        1R: n=40 thắng 55% EV +0.10R chuỗi thua 4 | 2R: n=36 thắng 28% EV -0.17R chuỗi thua 9
+   K≥0 short                       1R: n=40 thắng 57% EV +0.15R chuỗi thua 5 | 2R: n=38 thắng 39% EV +0.18R chuỗi thua 5
+K≥0.5 (tất cả)                     1R: n=46 thắng 41% EV -0.17R chuỗi thua 6 | 2R: n=45 thắng 27% EV -0.20R chuỗi thua 14
+   K≥0.5 long                      1R: n=22 thắng 36% EV -0.27R chuỗi thua 4 | 2R: n=22 thắng 14% EV -0.59R chuỗi thua 8
+   K≥0.5 short                     1R: n=24 thắng 46% EV -0.08R chuỗi thua 3 | 2R: n=23 thắng 39% EV +0.17R chuỗi thua 7
+K≥1 (tất cả)                       1R: n=9 thắng 56% EV +0.11R chuỗi thua 2 | 2R: n=9 thắng 44% EV +0.33R chuỗi thua 2
+   K≥1 long                        1R: n=2 thắng 100% EV +1.00R chuỗi thua 0 | 2R: n=2 thắng 50% EV +0.50R chuỗi thua 1
+   K≥1 short                       1R: n=7 thắng 43% EV -0.14R chuỗi thua 3 | 2R: n=7 thắng 43% EV +0.29R chuỗi thua 3
+K≥2 (tất cả)                       1R: n=1 thắng 100% EV +1.00R chuỗi thua 0 | 2R: n=1 thắng 100% EV +2.00R chuỗi thua 0
+   K≥2 long                        n=0
+   K≥2 short                       1R: n=1 thắng 100% EV +1.00R chuỗi thua 0 | 2R: n=1 thắng 100% EV +2.00R chuỗi thua 0
+K≥3 (tất cả)                       n=0
+   K≥3 long                        n=0
+   K≥3 short                       n=0
+
+=== PHẦN B: lần chạm cụm heatmap có / không có hấp thụ gần cụm (±0,3%, −30p…+2h) ===
+K≥1 CÓ hấp thụ                     1R: n=5 thắng 20% EV -0.60R chuỗi thua 4 | 2R: n=5 thắng 20% EV -0.40R chuỗi thua 4
+K≥1 KHÔNG hấp thụ                  1R: n=74 thắng 43% EV -0.14R chuỗi thua 6 | 2R: n=67 thắng 24% EV -0.28R chuỗi thua 8
+K≥2 CÓ hấp thụ                     n=0
+K≥2 KHÔNG hấp thụ                  1R: n=79 thắng 42% EV -0.16R chuỗi thua 6 | 2R: n=72 thắng 24% EV -0.29R chuỗi thua 8
+K≥3 CÓ hấp thụ                     n=0
+K≥3 KHÔNG hấp thụ                  1R: n=79 thắng 42% EV -0.16R chuỗi thua 6 | 2R: n=72 thắng 24% EV -0.29R chuỗi thua 8
