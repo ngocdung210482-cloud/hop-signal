@@ -1,0 +1,23 @@
+
+===== DOGEUSDT =====
+ [T1 cùng hướng · limit 50%] TỔNG n= 694 thắng  49% EV1R -0.02 chuỗi thua  8 | EV2R -0.08
+     2020: n=  99 thắng  48% EV1R -0.03 chuỗi thua  5 | EV2R -0.27
+     2021: n=  96 thắng  45% EV1R -0.10 chuỗi thua  8 | EV2R -0.30
+     2022: n=  67 thắng  46% EV1R -0.07 chuỗi thua  6 | EV2R -0.11
+     2023: n=  97 thắng  49% EV1R -0.01 chuỗi thua  5 | EV2R -0.11
+     2024: n=  88 thắng  45% EV1R -0.09 chuỗi thua  6 | EV2R -0.16
+     2025: n= 133 thắng  53% EV1R +0.05 chuỗi thua  7 | EV2R +0.15
+     2026: n= 114 thắng  53% EV1R +0.05 chuỗi thua  5 | EV2R +0.09
+ [T1 cùng hướng · vào ngay] TỔNG n= 755 thắng  50% EV1R +0.00 chuỗi thua 10 | EV2R -0.08
+ [không lọc · limit 50%] TỔNG n=4072 thắng  51% EV1R +0.03 chuỗi thua 10 | EV2R -0.03
+ [không lọc · vào ngay] TỔNG n=4344 thắng  50% EV1R +0.00 chuỗi thua 12 | EV2R -0.11
+
+===== GỘP mọi đồng (T1 cùng hướng · limit 50%) =====
+ TỔNG n= 694 thắng  49% EV1R -0.02 chuỗi thua  8 | EV2R -0.08
+   2020: n=  99 thắng  48% EV1R -0.03 chuỗi thua  5 | EV2R -0.27
+   2021: n=  96 thắng  45% EV1R -0.10 chuỗi thua  8 | EV2R -0.30
+   2022: n=  67 thắng  46% EV1R -0.07 chuỗi thua  6 | EV2R -0.11
+   2023: n=  97 thắng  49% EV1R -0.01 chuỗi thua  5 | EV2R -0.11
+   2024: n=  88 thắng  45% EV1R -0.09 chuỗi thua  6 | EV2R -0.16
+   2025: n= 133 thắng  53% EV1R +0.05 chuỗi thua  7 | EV2R +0.15
+   2026: n= 114 thắng  53% EV1R +0.05 chuỗi thua  5 | EV2R +0.09
